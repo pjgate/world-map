@@ -150,10 +150,11 @@ main{position:relative;overflow:hidden;background:var(--sea)}
    DỮ LIỆU — sửa ở đây khi cần cập nhật. Mã nước = mã số ISO 3166-1
    (ví dụ Việt Nam = "704"), trùng với id trong world-atlas.
    ===================================================================== */
-const VERSION = '1.4.10';
-const UPDATED = '28/11/2026';
+const VERSION = '1.4.11';
+const UPDATED = '29/11/2026';
 /* Ghi chú phiên bản (mới nhất ở trên) — đồng bộ với CHANGELOG.md */
 const CHANGELOG = [
+  ['1.4.11','29/11/2026','Cập nhật ngày: CENTCOM bác cáo buộc thu phí Hormuz; FT ghi nhận ít nhất sáu tàu bị đánh nhiều lần gần Hormuz; Saudi đánh chặn tên lửa Houthi nhắm Riyadh và Al Shuqaiq; Jensen Huang đến Washington.'],
   ['1.4.10','28/11/2026','Cập nhật ngày: Mỹ vô hiệu hóa thêm một tàu cố phá phong tỏa Iran; Ukraine đề xuất ngừng bắn trên Biển Đen; Iran phủ nhận tấn công Kuwait.'],
   ['1.4.9','27/11/2026','Cập nhật ngày: Houthi tấn công nhà máy lọc dầu Jazan của Saudi; Iran tuyên bố tàu trúng thủy lôi ở Hormuz; drone Iran giết hai công nhân Ý ở Kuwait; Trump dọa thuế 40% với Trung Quốc; Quốc hội Mỹ siết kiểm soát thiết bị chip.'],
   ['1.4.8','25/11/2026','Cập nhật ngày: Iran thêm 26 tàu (chủ yếu tàu kéo) vào danh sách vi phạm Hormuz; Houthi tuyên bố tấn công nhà máy Ras Tanura; Mỹ gác ý tưởng hợp tác kinh doanh với Nga; Anthropic ra mắt Claude Ship.'],
@@ -207,8 +208,8 @@ const CONFLICTS = [
    note:'Ngừng bắn từ tháng 10/2025 nhưng Israel vẫn không kích: ngày 18/11 tuyên bố đợt tấn công mới ở miền trung Gaza, ngày 24/11 giết giám đốc an ninh nội bộ của Hamas. Theo Al Jazeera, ít nhất 1.679 người Palestine thiệt mạng kể từ khi ngừng bắn. Ngày 26/11 không kích Israel làm 10 người chết theo quan chức bệnh viện Palestine (Local10).'},
   {name:'Israel – Hezbollah (Liban)', level:'elevated', status:'ceasefire', since:'03/2026', at:[35.7,33.4], countries:['422','376'], killed:4593,
    note:'Bùng phát lại tháng 3/2026; ngừng bắn tạm thời từ 16/4 nhưng Israel vẫn không kích. Đàm phán bế tắc.'},
-  {name:'Yemen / Biển Đỏ (Houthi)', level:'high', status:'active', changed:'2026-11-26', since:'07/2026 (lần này)', at:[44.5,15.5], countries:['887'], killed:4808,
-   note:'Giao tranh nổ ra lại tháng 7/2026 sau 4 năm đình chiến. Houthi đe dọa tàu qua Bab el-Mandeb và tấn công đường ống Đông–Tây của Ả Rập Xê Út. Ngày 20/11 liên quân do Saudi dẫn đầu không kích cảng Hodeidah; Houthi dọa đánh Jeddah và mọi cảng Biển Đỏ của Saudi. Ngày 25/11 Houthi tấn công cảng Jizan của Saudi (thiệt hại nhỏ theo liên quân) và liên quân nói đã đánh chặn drone trên cảng Jeddah. Ngày 26/11 Houthi tấn công nhà máy lọc dầu Jazan (400.000 thùng/ngày) trên bờ Biển Đỏ, làm gián đoạn một phần hoạt động theo Saudi Press Agency dẫn nguồn Bộ Năng lượng. Cũng ngày 25/11 Houthi tuyên bố tấn công nhà máy lọc dầu Ras Tanura và khu tài chính Riyadh; Reuters, dẫn một nguồn tin, cho biết nhà máy đã bị tấn công.'},
+  {name:'Yemen / Biển Đỏ (Houthi)', level:'high', status:'active', changed:'2026-11-28', since:'07/2026 (lần này)', at:[44.5,15.5], countries:['887'], killed:4808,
+   note:'Giao tranh nổ ra lại tháng 7/2026 sau 4 năm đình chiến. Houthi đe dọa tàu qua Bab el-Mandeb và tấn công đường ống Đông–Tây của Ả Rập Xê Út. Ngày 20/11 liên quân do Saudi dẫn đầu không kích cảng Hodeidah; Houthi dọa đánh Jeddah và mọi cảng Biển Đỏ của Saudi. Ngày 25/11 Houthi tấn công cảng Jizan của Saudi (thiệt hại nhỏ theo liên quân) và liên quân nói đã đánh chặn drone trên cảng Jeddah. Ngày 26/11 Houthi tấn công nhà máy lọc dầu Jazan (400.000 thùng/ngày) trên bờ Biển Đỏ, làm gián đoạn một phần hoạt động theo Saudi Press Agency dẫn nguồn Bộ Năng lượng. Cũng ngày 25/11 Houthi tuyên bố tấn công nhà máy lọc dầu Ras Tanura và khu tài chính Riyadh; Reuters, dẫn một nguồn tin, cho biết nhà máy đã bị tấn công. Ngày 28/11 liên quân Saudi cho biết đã đánh chặn một tên lửa đạn đạo nhắm vào Al Shuqaiq và một tên lửa hành trình nhắm vào Riyadh (phát ngôn viên Turki Al-Malki, qua CBS News).'},
   {name:'Nội chiến Sudan (SAF – RSF)', level:'high', status:'active', since:'04/2023', at:[30.0,13.3], countries:['729'], killed:3280,
    note:'Quân đội giành lại đất ở Kordofan. Hàng triệu người phải sơ tán, nạn đói nghiêm trọng.'},
   {name:'Somalia – al-Shabaab', level:'high', status:'active', since:'2006', at:[45.3,2.8], countries:['706'], killed:2915,
@@ -414,6 +415,22 @@ const CATS = {
   logistics:{c:'#1baf7a', t:'Logistics'}
 };
 const NEWS = [
+  {date:'2026-11-28', cat:'logistics', score:4, at:[56.4,26.5], countries:['364','512','840'],
+   title:'CENTCOM bác bỏ cáo buộc thu phí qua Hormuz và thu giữ tàu dầu Iran',
+   note:'CENTCOM phủ nhận việc thu giữ tàu dầu Iran hoặc thu phí qua eo Hormuz, theo Al Jazeera dẫn trong live blog ngày 28/11. Tư lệnh quân đội Iran Amir Hatami nói eo biển sẽ đóng cho đến khi đáp ứng điều kiện của Tehran (Tasnim, chưa xác minh). IMO cho biết chưa có thông tin về thỏa thuận vận tải Hormuz giữa Iran và Oman.',
+   src:'https://www.dawn.com/live/iran-israel-war'},
+  {date:'2026-11-28', cat:'logistics', score:4, at:[56.4,26.5], countries:['364','784'],
+   title:'FT: ít nhất sáu tàu bị đánh nhiều lần gần eo Hormuz',
+   note:'Theo Financial Times (qua LB.ua), ít nhất sáu tàu gần Hormuz đã bị tấn công hai lần trở lên trong hai tháng qua, theo công ty tư vấn an ninh EOS Risk; bài báo quy các vụ này cho Iran. Tàu Tara Gas bị đánh ngày 16 và 17/11 và bốc cháy; ADNOC từ chối bình luận về hoạt động tàu.',
+   src:'https://en.lb.ua/news/2026/11/28/51898_ft_iran_struck_least_six_ships.html'},
+  {date:'2026-11-28', cat:'conflict', score:4, at:[46.7,24.7], countries:['887','682'],
+   title:'Liên quân Saudi đánh chặn tên lửa Houthi nhắm vào Riyadh và Al Shuqaiq',
+   note:'Liên quân do Saudi dẫn đầu cho biết đã đánh chặn một tên lửa đạn đạo nhắm vào Al Shuqaiq (Reuters, 28/11) và một tên lửa hành trình nhắm vào Riyadh, theo phát ngôn viên Turki Al-Malki. Hãng Saba của Houthi nói các cuộc không kích của Saudi đã làm hư hại nhà dân ở Sanaa.',
+   src:'https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/'},
+  {date:'2026-11-28', cat:'tech', score:3, at:[-77.04,38.9], countries:['840'],
+   title:'Jensen Huang đến Washington sau khi trở lại làm CEO Nvidia',
+   note:'Theo NPR, Jensen Huang đã đến Washington để đối mặt các câu hỏi khó sau khi trở lại làm CEO Nvidia.',
+   src:'https://npr.org/2026/11/28/nx-s1-6055695/back-as-nvidia-ceo-jensen-huang-heads-to-washington-for-tough-questions'},
   {date:'2026-11-28', cat:'logistics', score:4, at:[56.4,26.5], countries:['364','840'],
    title:'Mỹ vô hiệu hóa thêm một tàu cố phá phong tỏa cảng Iran',
    note:'CENTCOM cho biết máy bay quân sự bắn vào đuôi tàu hàng Palau-flagged Pacific Archer, làm hỏng hệ thống đẩy; không ai trong thủy thủ đoàn bị thương. Theo Al Jazeera, đây là tàu thứ 15 bị Mỹ vô hiệu hóa công khai kể từ tháng 4, và Mỹ đã chuyển hướng 158 tàu từ khi tái lập phong tỏa vào tháng 7. IRGC nói hai tàu dầu thử tuyến không được phép qua Hormuz và một tàu trúng thủy lôi; thông tin này chưa được xác minh độc lập.',
@@ -569,6 +586,10 @@ const NEWS = [
 ];
 
 const SOURCES = [
+  ['CENTCOM bác cáo buộc thu phí Hormuz — Dawn (live blog), 28/11/2026','https://www.dawn.com/live/iran-israel-war'],
+  ['FT: ít nhất sáu tàu bị đánh gần Hormuz — LB.ua (dẫn FT), 28/11/2026','https://en.lb.ua/news/2026/11/28/51898_ft_iran_struck_least_six_ships.html'],
+  ['Liên quân Saudi đánh chặn tên lửa Houthi — CBS News (live), 28/11/2026','https://www.cbsnews.com/live-updates/iran-war-trump-us-threats-diplomacy-strait-of-hormuz/'],
+  ['Jensen Huang đến Washington — NPR, 28/11/2026','https://npr.org/2026/11/28/nx-s1-6055695/back-as-nvidia-ceo-jensen-huang-heads-to-washington-for-tough-questions'],
   ['Mỹ vô hiệu hóa tàu cố phá phong tỏa Iran — Al Jazeera, 27/11/2026','https://www.aljazeera.com/news/2026/11/27/us-military-says-it-disabled-merchant-ship-trying-to-breach-iran-blockade'],
   ['Ukraine đề xuất ngừng bắn Biển Đen — Al Jazeera, 27/11/2026','https://aljazeera.com/news/2026/11/27/kyiv-offers-black-sea-ceasefire-as-putin-expands-russias-navy'],
   ['Iran phủ nhận ở Kuwait; Houthi đánh nhà máy Jazan — Gulf News, 27/11/2026','https://gulfnews.com/world/mena/middle-east-conflict-saudi-refinery-attack-kills-worker-iran-denies-deadly-kuwait-strike-1.500761343'],

@@ -5,6 +5,12 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.11 — 29/11/2026
+
+- Thêm 4 tin trong khung 28/11 (07:30) – 29/11 (07:30) GMT+7: CENTCOM bác cáo buộc thu phí và thu giữ tàu dầu ở Hormuz (28/11); FT ghi nhận ít nhất sáu tàu bị đánh nhiều lần gần Hormuz (28/11, qua LB.ua); liên quân Saudi đánh chặn tên lửa Houthi nhắm Riyadh và Al Shuqaiq (28/11); Jensen Huang đến Washington sau khi trở lại làm CEO Nvidia (28/11, NPR, chỉ dựa trên tiêu đề bài báo).
+- Cập nhật xung đột Yemen/Biển Đỏ (28/11).
+- Không đưa vào tin: cáo buộc Claude cố tình làm giảm chất lượng nghiên cứu AI (chỉ có blog và bài đăng X, chưa có nguồn uy tín); Anthropic phủ nhận trên X và thừa nhận một biện pháp bảo vệ áp dụng hai ngày vào tháng 6 (cần theo dõi thêm).
+
 ## v1.4.10 — 28/11/2026
 
 - Thêm 2 tin trong khung 27/11 (07:30) – 28/11 (07:30) GMT+7: Mỹ vô hiệu hóa thêm một tàu cố phá phong tỏa Iran (CENTCOM, báo cáo 27/11); Ukraine đề xuất ngừng bắn trên Biển Đen và đang chờ Nga phản hồi (27/11).
