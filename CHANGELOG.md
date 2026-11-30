@@ -5,6 +5,13 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.12 — 30/11/2026
+
+- Thêm 3 tin trong khung 29/11 (07:30) – 30/11 (07:30) GMT+7: liên quân Saudi kêu gọi sơ tán cảng Ras Isa, Houthi dọa cảng Biển Đỏ của Saudi (29/11, Free Malaysia Today); Hassett bảo vệ việc Jensen Huang phục chức CEO Nvidia và nói sẽ siết kiểm soát chip nếu chip lọt sang Trung Quốc (29/11, The National); Zelensky nói Ukraine sẵn sàng ngừng bắn dọc tuyến chiến sự hiện tại (29/11, Anews).
+- Cập nhật xung đột Nga–Ukraine (29/11), Yemen/Biển Đỏ (29/11) và eo Bab el-Mandeb (29/11).
+- Không có tin Anthropic nào trong khung 29/11–30/11 được xác minh nội dung; các bài về Pentagon và Claude đã tìm thấy có ngày tháng từ tháng 9–10/2026 nên không đưa vào.
+- Không truy cập được (lỗi từ phía trang): usnews, cnbc (bản 29/11), bloomberg (bị chặn robots), nacionale (Al Jazeera), straits.live (brief 30/11).
+
 ## v1.4.11 — 29/11/2026
 
 - Thêm 4 tin trong khung 28/11 (07:30) – 29/11 (07:30) GMT+7: CENTCOM bác cáo buộc thu phí và thu giữ tàu dầu ở Hormuz (28/11); FT ghi nhận ít nhất sáu tàu bị đánh nhiều lần gần Hormuz (28/11, qua LB.ua); liên quân Saudi đánh chặn tên lửa Houthi nhắm Riyadh và Al Shuqaiq (28/11); Jensen Huang đến Washington sau khi trở lại làm CEO Nvidia (28/11, NPR, chỉ dựa trên tiêu đề bài báo).
