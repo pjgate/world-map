@@ -150,10 +150,11 @@ main{position:relative;overflow:hidden;background:var(--sea)}
    DỮ LIỆU — sửa ở đây khi cần cập nhật. Mã nước = mã số ISO 3166-1
    (ví dụ Việt Nam = "704"), trùng với id trong world-atlas.
    ===================================================================== */
-const VERSION = '1.4.12';
-const UPDATED = '30/11/2026';
+const VERSION = '1.4.13';
+const UPDATED = '01/12/2026';
 /* Ghi chú phiên bản (mới nhất ở trên) — đồng bộ với CHANGELOG.md */
 const CHANGELOG = [
+  ['1.4.13','01/12/2026','Cập nhật ngày: CENTCOM phá hủy tàu rải thủy lôi ở Hormuz, IRGC nói hai tàu dầu trúng mìn; liên quân Saudi không kích 24 mục tiêu Houthi gồm cảng Ras Isa; Nvidia mở rộng kiểm soát xuất khẩu, Huang điều trần 1–3/12; Anthropic hoãn huấn luyện mô hình Claude tiên phong sang tháng 1/2027.'],
   ['1.4.12','30/11/2026','Cập nhật ngày: liên quân Saudi kêu gọi sơ tán cảng Ras Isa, Houthi dọa cảng Biển Đỏ của Saudi; Hassett bảo vệ việc phục chức Jensen Huang và nói sẽ siết kiểm soát chip nếu chip lọt sang Trung Quốc; Zelensky sẵn sàng ngừng bắn dọc tuyến hiện tại.'],
   ['1.4.11','29/11/2026','Cập nhật ngày: CENTCOM bác cáo buộc thu phí Hormuz; FT ghi nhận ít nhất sáu tàu bị đánh nhiều lần gần Hormuz; Saudi đánh chặn tên lửa Houthi nhắm Riyadh và Al Shuqaiq; Jensen Huang đến Washington.'],
   ['1.4.10','28/11/2026','Cập nhật ngày: Mỹ vô hiệu hóa thêm một tàu cố phá phong tỏa Iran; Ukraine đề xuất ngừng bắn trên Biển Đen; Iran phủ nhận tấn công Kuwait.'],
@@ -201,16 +202,16 @@ const BLOCS = {
 
 /* level: critical | high | elevated | watch ; status: 'active' | 'ceasefire' */
 const CONFLICTS = [
-  {name:'Nga – Ukraine', level:'critical', status:'active', changed:'2026-11-29', since:'02/2022', at:[37.5,48.2], countries:['804','643'], killed:64439,
-   note:'Xung đột đẫm máu nhất năm 2026, số người chết gấp hơn 13 lần bất kỳ cuộc chiến nào khác. Ngày 23/11 Ukraine dùng drone biển đánh chìm tàu hộ tống Nga Merkury gần Benghazi (Libya); đàm phán do Mỹ làm trung gian chưa có đột phá. Ngày 25/11 Reuters (dẫn FT, chưa được xác minh) đưa tin chính quyền Mỹ âm thầm gác đề xuất dùng hợp tác kinh doanh làm động lực để Nga chấm dứt chiến tranh. Ngày 27/11 Ngoại trưởng Ukraine công bố đề xuất ngừng bắn trên Biển Đen và đang chờ Nga phản hồi. Ngày 29/11 Zelensky nói Ukraine sẵn sàng ngừng bắn dọc tuyến chiến sự hiện tại và tiếp tục đàm phán (Anews, UNITED24).'},
-  {name:'Iran – Israel / Mỹ', level:'critical', status:'active', changed:'2026-11-27', since:'28/02/2026', at:[54.5,28.5], countries:['364','376'], killed:3859,
-   note:'Từ tháng 9 chủ yếu giao tranh trên biển; tháng 11 lan lại vào đất liền. Ngày 18/11 Iran tấn công Kuwait và Bahrain sau khi Mỹ đánh đảo Qeshm. Tuần 16–23/11 có khoảng 10 tàu dầu bị tấn công ở Hormuz; ngày 23/11 Iran tuyên bố sẽ dùng mọi công cụ chống phong tỏa hải quân của Mỹ. Ngày 26/11 drone Iran tấn công Kuwait làm hai công dân Ý làm việc cho Rheinmetall thiệt mạng (theo Bloomberg dẫn ANSA). Ngày 27/11 Iran phủ nhận mọi chiến dịch ở Kuwait; Kuwait nói hai người Ý là kỹ thuật viên của Rheinmetall Italia (Gulf News).'},
+  {name:'Nga – Ukraine', level:'critical', status:'active', changed:'2026-11-30', since:'02/2022', at:[37.5,48.2], countries:['804','643'], killed:64439,
+   note:'Ngày 30/11: Ngoại trưởng Nga Lavrov nói Nga sẵn sàng đàm phán nhưng không đình chỉ chiến dịch quân sự trong lúc đàm phán (Xinhua). Xung đột đẫm máu nhất năm 2026, số người chết gấp hơn 13 lần bất kỳ cuộc chiến nào khác. Ngày 23/11 Ukraine dùng drone biển đánh chìm tàu hộ tống Nga Merkury gần Benghazi (Libya); đàm phán do Mỹ làm trung gian chưa có đột phá. Ngày 25/11 Reuters (dẫn FT, chưa được xác minh) đưa tin chính quyền Mỹ âm thầm gác đề xuất dùng hợp tác kinh doanh làm động lực để Nga chấm dứt chiến tranh. Ngày 27/11 Ngoại trưởng Ukraine công bố đề xuất ngừng bắn trên Biển Đen và đang chờ Nga phản hồi. Ngày 29/11 Zelensky nói Ukraine sẵn sàng ngừng bắn dọc tuyến chiến sự hiện tại và tiếp tục đàm phán (Anews, UNITED24).'},
+  {name:'Iran – Israel / Mỹ', level:'critical', status:'active', changed:'2026-11-30', since:'28/02/2026', at:[54.5,28.5], countries:['364','376'], killed:3859,
+   note:'Ngày 30/11: Mohsen Rezaei cảnh báo đáp trả có thể gây "khủng hoảng kinh tế lớn nhất thế kỷ"; tỷ giá chợ đổi tiền khoảng 3 triệu rial/USD, mức thấp kỷ lục (CBS News). Từ tháng 9 chủ yếu giao tranh trên biển; tháng 11 lan lại vào đất liền. Ngày 18/11 Iran tấn công Kuwait và Bahrain sau khi Mỹ đánh đảo Qeshm. Tuần 16–23/11 có khoảng 10 tàu dầu bị tấn công ở Hormuz; ngày 23/11 Iran tuyên bố sẽ dùng mọi công cụ chống phong tỏa hải quân của Mỹ. Ngày 26/11 drone Iran tấn công Kuwait làm hai công dân Ý làm việc cho Rheinmetall thiệt mạng (theo Bloomberg dẫn ANSA). Ngày 27/11 Iran phủ nhận mọi chiến dịch ở Kuwait; Kuwait nói hai người Ý là kỹ thuật viên của Rheinmetall Italia (Gulf News).'},
   {name:'Israel – Gaza (Hamas)', level:'high', status:'ceasefire', changed:'2026-11-26', since:'10/2023', at:[34.4,31.45], countries:['376','275'], killed:1155,
    note:'Ngừng bắn từ tháng 10/2025 nhưng Israel vẫn không kích: ngày 18/11 tuyên bố đợt tấn công mới ở miền trung Gaza, ngày 24/11 giết giám đốc an ninh nội bộ của Hamas. Theo Al Jazeera, ít nhất 1.679 người Palestine thiệt mạng kể từ khi ngừng bắn. Ngày 26/11 không kích Israel làm 10 người chết theo quan chức bệnh viện Palestine (Local10).'},
   {name:'Israel – Hezbollah (Liban)', level:'elevated', status:'ceasefire', since:'03/2026', at:[35.7,33.4], countries:['422','376'], killed:4593,
    note:'Bùng phát lại tháng 3/2026; ngừng bắn tạm thời từ 16/4 nhưng Israel vẫn không kích. Đàm phán bế tắc.'},
-  {name:'Yemen / Biển Đỏ (Houthi)', level:'high', status:'active', changed:'2026-11-29', since:'07/2026 (lần này)', at:[44.5,15.5], countries:['887'], killed:4808,
-   note:'Giao tranh nổ ra lại tháng 7/2026 sau 4 năm đình chiến. Houthi đe dọa tàu qua Bab el-Mandeb và tấn công đường ống Đông–Tây của Ả Rập Xê Út. Ngày 20/11 liên quân do Saudi dẫn đầu không kích cảng Hodeidah; Houthi dọa đánh Jeddah và mọi cảng Biển Đỏ của Saudi. Ngày 25/11 Houthi tấn công cảng Jizan của Saudi (thiệt hại nhỏ theo liên quân) và liên quân nói đã đánh chặn drone trên cảng Jeddah. Ngày 26/11 Houthi tấn công nhà máy lọc dầu Jazan (400.000 thùng/ngày) trên bờ Biển Đỏ, làm gián đoạn một phần hoạt động theo Saudi Press Agency dẫn nguồn Bộ Năng lượng. Cũng ngày 25/11 Houthi tuyên bố tấn công nhà máy lọc dầu Ras Tanura và khu tài chính Riyadh; Reuters, dẫn một nguồn tin, cho biết nhà máy đã bị tấn công. Ngày 28/11 liên quân Saudi cho biết đã đánh chặn một tên lửa đạn đạo nhắm vào Al Shuqaiq và một tên lửa hành trình nhắm vào Riyadh (phát ngôn viên Turki Al-Malki, qua CBS News). Ngày 29/11 liên quân Saudi kêu gọi sơ tán cảng Ras Isa, Houthi đáp trả bằng việc dọa các cảng Biển Đỏ của Saudi (Free Malaysia Today).'},
+  {name:'Yemen / Biển Đỏ (Houthi)', level:'high', status:'active', changed:'2026-11-30', since:'07/2026 (lần này)', at:[44.5,15.5], countries:['887'], killed:4808,
+   note:'Ngày 30/11: liên quân Saudi không kích 24 mục tiêu Houthi, trong đó có cảng Ras Isa (Kuwait Times); Houthi nói tấn công cảng Jeddah (The Defense Post). Giao tranh nổ ra lại tháng 7/2026 sau 4 năm đình chiến. Houthi đe dọa tàu qua Bab el-Mandeb và tấn công đường ống Đông–Tây của Ả Rập Xê Út. Ngày 20/11 liên quân do Saudi dẫn đầu không kích cảng Hodeidah; Houthi dọa đánh Jeddah và mọi cảng Biển Đỏ của Saudi. Ngày 25/11 Houthi tấn công cảng Jizan của Saudi (thiệt hại nhỏ theo liên quân) và liên quân nói đã đánh chặn drone trên cảng Jeddah. Ngày 26/11 Houthi tấn công nhà máy lọc dầu Jazan (400.000 thùng/ngày) trên bờ Biển Đỏ, làm gián đoạn một phần hoạt động theo Saudi Press Agency dẫn nguồn Bộ Năng lượng. Cũng ngày 25/11 Houthi tuyên bố tấn công nhà máy lọc dầu Ras Tanura và khu tài chính Riyadh; Reuters, dẫn một nguồn tin, cho biết nhà máy đã bị tấn công. Ngày 28/11 liên quân Saudi cho biết đã đánh chặn một tên lửa đạn đạo nhắm vào Al Shuqaiq và một tên lửa hành trình nhắm vào Riyadh (phát ngôn viên Turki Al-Malki, qua CBS News). Ngày 29/11 liên quân Saudi kêu gọi sơ tán cảng Ras Isa, Houthi đáp trả bằng việc dọa các cảng Biển Đỏ của Saudi (Free Malaysia Today).'},
   {name:'Nội chiến Sudan (SAF – RSF)', level:'high', status:'active', since:'04/2023', at:[30.0,13.3], countries:['729'], killed:3280,
    note:'Quân đội giành lại đất ở Kordofan. Hàng triệu người phải sơ tán, nạn đói nghiêm trọng.'},
   {name:'Somalia – al-Shabaab', level:'high', status:'active', since:'2006', at:[45.3,2.8], countries:['706'], killed:2915,
@@ -245,8 +246,8 @@ const CONFLICTS = [
 
 /* status: blocked | high | moderate | normal | watch | seasonal */
 const CHOKEPOINTS = [
-  {name:'Eo Hormuz', at:[56.4,26.5], status:'blocked', changed:'2026-11-28',
-   note:'Bị Iran phong tỏa phần lớn từ 28/02/2026. Tàu đi theo hành lang có Mỹ hộ tống trung bình 38 lượt/ngày (19–21/11, theo JMIC), so với khoảng 138 lượt/ngày năm 2025. Số tàu ra vào vùng Vịnh 17–23/11 giảm hơn 40% so với đầu tháng; khoảng 218 tàu nằm chờ phía đông eo biển. JMIC giữ mức đe dọa "nghiêm trọng"; IMO ghi nhận 141 vụ việc, 25 thuyền viên thiệt mạng (23/11). Ngày 26/11 Iran tuyên bố tàu trúng thủy lôi trong eo biển; theo Straits, tuyên bố này chưa được cơ quan hàng hải nào xác nhận. Ngày 25/11 Iran thêm 26 tàu, chủ yếu tàu kéo, vào danh sách không tuân thủ (tổng 266 tàu đi qua không có phép của Tehran). Ngày 25/11 UKMTO báo một tàu dầu bị vật thể không rõ nguồn gốc phát nổ gần, cách Dubai khoảng 50 hải lý về phía tây, không có thiệt hại hay thương vong. Ngày 26/11 (CENTCOM, Al Jazeera 27/11) Mỹ bắn vô hiệu hóa tàu Pacific Archer cố phá phong tỏa, đây là tàu thứ 15 bị vô hiệu hóa công khai từ tháng 4.'},
+  {name:'Eo Hormuz', at:[56.4,26.5], status:'blocked', changed:'2026-11-30',
+   note:'Ngày 30/11: CENTCOM cho biết đã phá hủy một tàu mặt nước không người lái của Iran đang chuẩn bị rải thủy lôi; IRGC nói hai tàu dầu trúng thủy lôi (ABC News). Bị Iran phong tỏa phần lớn từ 28/02/2026. Tàu đi theo hành lang có Mỹ hộ tống trung bình 38 lượt/ngày (19–21/11, theo JMIC), so với khoảng 138 lượt/ngày năm 2025. Số tàu ra vào vùng Vịnh 17–23/11 giảm hơn 40% so với đầu tháng; khoảng 218 tàu nằm chờ phía đông eo biển. JMIC giữ mức đe dọa "nghiêm trọng"; IMO ghi nhận 141 vụ việc, 25 thuyền viên thiệt mạng (23/11). Ngày 26/11 Iran tuyên bố tàu trúng thủy lôi trong eo biển; theo Straits, tuyên bố này chưa được cơ quan hàng hải nào xác nhận. Ngày 25/11 Iran thêm 26 tàu, chủ yếu tàu kéo, vào danh sách không tuân thủ (tổng 266 tàu đi qua không có phép của Tehran). Ngày 25/11 UKMTO báo một tàu dầu bị vật thể không rõ nguồn gốc phát nổ gần, cách Dubai khoảng 50 hải lý về phía tây, không có thiệt hại hay thương vong. Ngày 26/11 (CENTCOM, Al Jazeera 27/11) Mỹ bắn vô hiệu hóa tàu Pacific Archer cố phá phong tỏa, đây là tàu thứ 15 bị vô hiệu hóa công khai từ tháng 4.'},
   {name:'Eo Bab el-Mandeb', at:[43.4,12.6], status:'high', changed:'2026-11-29',
    note:'Houthi đe dọa và tấn công trở lại. Ngày 17/11/2026 có 44 lượt tàu đi qua. Sau khi liên quân Saudi đánh cảng Hodeidah, Houthi kêu gọi hãng tàu rút khỏi các cảng Biển Đỏ của Saudi và dọa tấn công Jeddah. Ngày 29/11 liên quân Saudi kêu gọi sơ tán cảng Ras Isa (Free Malaysia Today).'},
   {name:'Kênh đào Suez', at:[32.35,30.6], status:'moderate',
@@ -416,6 +417,34 @@ const CATS = {
   logistics:{c:'#1baf7a', t:'Logistics'}
 };
 const NEWS = [
+  {date:'2026-11-30', cat:'logistics', score:5, at:[56.4,26.5], countries:['364','840'],
+   title:'CENTCOM phá hủy tàu không người lái Iran đang rải thủy lôi ở Hormuz; IRGC nói hai tàu dầu trúng thủy lôi',
+   note:'Theo ABC News (Good Morning America, cập nhật 30/11), CENTCOM cho biết đã phá hủy một tàu mặt nước không người lái của Iran đang chuẩn bị rải thủy lôi; IRGC Hải quân nói hai tàu dầu trúng thủy lôi trong eo Hormuz. Tư lệnh quân đội Iran Amir Hatami nói eo biển sẽ đóng cho đến khi Mỹ chấp nhận điều kiện của Iran.',
+   src:'https://www.goodmorningamerica.com/news/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands-138369648'},
+  {date:'2026-11-30', cat:'conflict', score:4, at:[48.2,26.7], countries:['887','682'],
+   title:'Liên quân Saudi không kích 24 mục tiêu Houthi, trong đó có cảng Ras Isa; Houthi nhận tấn công cảng Jeddah',
+   note:'Theo Kuwait Times, liên quân do Saudi dẫn đầu không kích 24 mục tiêu Houthi, trong đó có cảng Ras Isa ở Yemen. The Defense Post (30/11) đưa tin Houthi tuyên bố tấn công cảng Jeddah của Saudi sau đợt không kích này.',
+   src:'https://kuwaittimes.com/article/54632/world/coalition-strikes-24-houthi-targets-including-ras-isa-port/'},
+  {date:'2026-11-30', cat:'tech', score:4, at:[-121.96,37.37], countries:['840'],
+   title:'Nvidia mở rộng chương trình tuân thủ xuất khẩu: nhà cung cấp neocloud ngoài Mỹ phải dùng Fleet Intelligence',
+   note:'Theo The Tribune (ANI), Nvidia công bố ngày 30/11 việc mở rộng chương trình tuân thủ an ninh quốc gia và kiểm soát xuất khẩu: nhà cung cấp neocloud ngoài Mỹ phải dùng công cụ Fleet Intelligence, bao phủ hơn 100.000 GPU trung tâm dữ liệu; lập vị trí giám đốc tuân thủ báo cáo trực tiếp cho CEO và hội đồng quản trị.',
+   src:'https://www.tribuneindia.com/news/ai-chip-export/nvidia-tightens-ai-chip-export-controls-a-day-before-huangs-congress-testimony'},
+  {date:'2026-11-30', cat:'tech', score:4, at:[-77.04,38.9], countries:['840'],
+   title:'Jensen Huang đối mặt điều trần quốc hội; Nvidia cân nhắc thay đổi hội đồng quản trị',
+   note:'Theo Fortune (30/11), Hạ nghị sĩ Michael McCaul gọi vụ Huang là "gián điệp biên giới" ("borderline espionage"). Lịch: Huang phỏng vấn kín với các ủy ban quốc hội ngày 1/12, luật sư trưởng Tim Teter ngày 2/12, phiên công khai của Ủy ban Ngân hàng Thượng viện ngày 3/12. TechCrunch (30/11) dẫn Semafor cho biết Nvidia cân nhắc thay đổi "lớn" hội đồng quản trị.',
+   src:'https://fortune.com/2026/11/30/borderline-espionage-nvidia-jensen-huang-tim-teter-congress-committees/'},
+  {date:'2026-11-30', cat:'tech', score:4, at:[-122.4,37.78], countries:['840'],
+   title:'Anthropic lùi giai đoạn huấn luyện mô hình Claude tiên phong sang tháng 1/2027 để sửa lỗ hổng và căn chỉnh',
+   note:'Theo MacRumors (30/11), CEO Dario Amodei cho biết giai đoạn tiền huấn luyện mô hình Claude biên giới tiếp theo bị lùi từ tháng 11 sang tháng 1, trễ sáu tuần; trang này nói không có sự cố an ninh nào gây ra việc hoãn. Anthropic đang sửa hơn 18.000 lỗ hổng, chuyển hơn 100 nhân sự sang nhóm căn chỉnh và bảo mật, và áp dụng thời gian chờ 14 ngày giữa việc huấn luyện một mô hình mới và dùng nó để cải thiện các mô hình sau.',
+   src:'https://www.macrumors.com/2026/11/30/anthropic-ai-development-delay/'},
+  {date:'2026-11-30', cat:'conflict', score:3, at:[51.4,35.7], countries:['364'],
+   title:'Iran cảnh báo đáp trả có thể gây "khủng hoảng kinh tế lớn nhất thế kỷ"; rial xuống đáy mới',
+   note:'Theo CBS News (30/11), Mohsen Rezaei, người đứng đầu Hội đồng An ninh Quốc gia Tối cao Iran, nói với CNN rằng đáp trả của Iran có thể gây "khủng hoảng kinh tế lớn nhất thế kỷ". Cũng theo CBS/AP, tỷ giá ở các tiệm đổi tiền chạm khoảng 3 triệu rial/USD, mức thấp kỷ lục.',
+   src:'https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/'},
+  {date:'2026-11-30', cat:'conflict', score:3, at:[35.0,48.5], countries:['804','643'],
+   title:'Lavrov: Nga không đình chỉ chiến dịch quân sự trong lúc đàm phán với Ukraine',
+   note:'Theo Xinhua (30/11), Ngoại trưởng Nga Sergei Lavrov nói Nga sẵn sàng đàm phán một giải pháp lâu dài nhưng sẽ không đình chỉ chiến dịch quân sự trong thời gian đàm phán. Ông cho rằng lệnh ngừng bắn mà EU và các nước NATO đòi hỏi sẽ giúp Ukraine có thời gian bổ sung kho dự trữ.',
+   src:'https://english.news.cn/20261130/a60fa9a0ec69426a83f766d5762a093f/c.html'},
   {date:'2026-11-29', cat:'logistics', score:4, at:[48.2,26.7], countries:['887','682'],
    title:'Liên quân Saudi kêu gọi sơ tán cảng Ras Isa, Houthi dọa cảng Biển Đỏ của Saudi',
    note:'Theo Free Malaysia Today (29/11), liên quân do Saudi dẫn đầu cảnh báo sơ tán cảng Ras Isa ở Yemen; Houthi đáp lại bằng lời đe dọa nhắm vào Jeddah và các cảng Biển Đỏ khác của Saudi. Theo France 24 cùng ngày, Pakistan đưa quân tới Saudi Arabia.',
@@ -599,6 +628,15 @@ const NEWS = [
 ];
 
 const SOURCES = [
+  ['CENTCOM phá hủy tàu rải thủy lôi; IRGC nói tàu dầu trúng mìn — Good Morning America (ABC), 30/11/2026','https://www.goodmorningamerica.com/news/live-updates/iran-live-updates-tehran-strait-hormuz-safe-demands-138369648'],
+  ['Liên quân Saudi không kích 24 mục tiêu Houthi — Kuwait Times, 30/11/2026','https://kuwaittimes.com/article/54632/world/coalition-strikes-24-houthi-targets-including-ras-isa-port/'],
+  ['Houthi nhận tấn công cảng Jeddah — The Defense Post, 30/11/2026','https://thedefensepost.com/2026/11/30/houthis-claim-jeddah-port-attack/'],
+  ['Nvidia mở rộng tuân thủ xuất khẩu — The Tribune (ANI), 01/12/2026','https://www.tribuneindia.com/news/ai-chip-export/nvidia-tightens-ai-chip-export-controls-a-day-before-huangs-congress-testimony'],
+  ['Huang đối mặt điều trần quốc hội — Fortune, 30/11/2026','https://fortune.com/2026/11/30/borderline-espionage-nvidia-jensen-huang-tim-teter-congress-committees/'],
+  ['Nvidia cân nhắc đổi hội đồng quản trị — TechCrunch, 30/11/2026','https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/'],
+  ['Anthropic lùi huấn luyện mô hình Claude tiên phong — MacRumors, 30/11/2026','https://www.macrumors.com/2026/11/30/anthropic-ai-development-delay/'],
+  ['Iran cảnh báo khủng hoảng kinh tế; rial đáy mới — CBS News, 30/11/2026','https://www.cbsnews.com/live-updates/iran-war-us-trump-strikes-economy/'],
+  ['Lavrov: Nga không đình chỉ chiến dịch trong đàm phán — Xinhua, 30/11/2026','https://english.news.cn/20261130/a60fa9a0ec69426a83f766d5762a093f/c.html'],
   ['Saudi kêu gọi sơ tán cảng Ras Isa — Free Malaysia Today, 29/11/2026','https://freemalaysiatoday.com/category/world/2026/11/29/saudi-coalition-issues-yemen-evacuation-warning-prompting-houthi-threats'],
   ['Hassett bảo vệ Jensen Huang — The National, 29/11/2026','https://thenationalnews.com/news/us/2026/11/29/jensen-huang-nvidia-kevin-hassett'],
   ['Zelensky sẵn sàng ngừng bắn dọc tuyến hiện tại — Anews, 29/11/2026','https://www.anews.com.tr/world/2026/11/29/zelenskyy-says-ukraine-ready-for-ceasefire-along-current-front-line'],

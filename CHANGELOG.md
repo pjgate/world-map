@@ -5,6 +5,12 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.13 — 01/12/2026
+
+- Thêm 7 tin trong khung 30/11 (07:30) – 01/12 (07:30) GMT+7: CENTCOM phá hủy tàu rải thủy lôi ở Hormuz, IRGC nói hai tàu dầu trúng thủy lôi (30/11, ABC News); liên quân Saudi không kích 24 mục tiêu Houthi gồm cảng Ras Isa, Houthi nhận tấn công cảng Jeddah (30/11, Kuwait Times, The Defense Post); Nvidia mở rộng kiểm soát tuân thủ xuất khẩu (30/11, The Tribune); Huang đối mặt điều trần quốc hội và Nvidia cân nhắc đổi hội đồng quản trị (30/11, Fortune, TechCrunch); Anthropic lùi huấn luyện mô hình Claude tiên phong sang tháng 1/2027 (30/11, MacRumors); Iran cảnh báo khủng hoảng kinh tế, rial xuống đáy mới (30/11, CBS News); Lavrov nói Nga không đình chỉ chiến dịch trong đàm phán (30/11, Xinhua).
+- Cập nhật diễn biến ngày 30/11 cho Hormuz, Yemen/Biển Đỏ, Iran và Nga–Ukraine.
+- Không đưa vào: đề xuất thuế Mục 301 (công bố 25–26/11, không nằm trong khung) và tin Meduza/Al Jazeera/KVIA vì không đọc được nội dung.
+
 ## v1.4.12 — 30/11/2026
 
 - Thêm 3 tin trong khung 29/11 (07:30) – 30/11 (07:30) GMT+7: liên quân Saudi kêu gọi sơ tán cảng Ras Isa, Houthi dọa cảng Biển Đỏ của Saudi (29/11, Free Malaysia Today); Hassett bảo vệ việc Jensen Huang phục chức CEO Nvidia và nói sẽ siết kiểm soát chip nếu chip lọt sang Trung Quốc (29/11, The National); Zelensky nói Ukraine sẵn sàng ngừng bắn dọc tuyến chiến sự hiện tại (29/11, Anews).
