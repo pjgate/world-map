@@ -5,6 +5,12 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.14 — 02/12/2026
+
+- Thêm 7 tin trong khung 01/12 (07:30) – 02/12 (07:30) GMT+7: tấn công tàu ở Hormuz đạt mức kỷ lục, Trump nói sẽ nối lại không kích vào năm mới nếu không có thỏa thuận (01/12, ABC News); Houthi tấn công bằng drone nhà máy khí Khamis Mushait, Saudi (01/12, Gulf News); Kushner và Witkoff báo cáo kín cho thượng nghị sĩ về Ukraine (01/12, AP); Jensen Huang bị thẩm vấn kín trước hai ủy ban Hạ viện (01/12, CBS News); Mỹ cảnh báo doanh nghiệp về môi trường kinh doanh ở Trung Quốc (01/12, Bloomberg qua News-Tribune); Anthropic nói Claude chưa phát hành tìm điểm yếu lý thuyết trong mật mã hậu lượng tử (01/12, AP qua Kursiv, CNBC); Qatar nói vẫn nỗ lực khôi phục đàm phán Mỹ–Iran (01/12, Khaleej Times).
+- Cập nhật diễn biến ngày 01/12 cho Hormuz, Yemen/Biển Đỏ, Iran và Nga–Ukraine.
+- Không đưa vào: tin về tàu kéo bị tấn công ở Hormuz (chỉ có qua tổng hợp Political Wire, không đọc được bài gốc), giá dầu 01/12 (không đọc được bài CNBC), và tin Anthropic lùi huấn luyện (đã có từ 30/11).
+
 ## v1.4.13 — 01/12/2026
 
 - Thêm 7 tin trong khung 30/11 (07:30) – 01/12 (07:30) GMT+7: CENTCOM phá hủy tàu rải thủy lôi ở Hormuz, IRGC nói hai tàu dầu trúng thủy lôi (30/11, ABC News); liên quân Saudi không kích 24 mục tiêu Houthi gồm cảng Ras Isa, Houthi nhận tấn công cảng Jeddah (30/11, Kuwait Times, The Defense Post); Nvidia mở rộng kiểm soát tuân thủ xuất khẩu (30/11, The Tribune); Huang đối mặt điều trần quốc hội và Nvidia cân nhắc đổi hội đồng quản trị (30/11, Fortune, TechCrunch); Anthropic lùi huấn luyện mô hình Claude tiên phong sang tháng 1/2027 (30/11, MacRumors); Iran cảnh báo khủng hoảng kinh tế, rial xuống đáy mới (30/11, CBS News); Lavrov nói Nga không đình chỉ chiến dịch trong đàm phán (30/11, Xinhua).
