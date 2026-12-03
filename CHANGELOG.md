@@ -5,6 +5,12 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.15 — 03/12/2026
+
+- Thêm 4 tin trong khung 02/12 (07:30) – 03/12 (07:30) GMT+7: tàu LNG Glasgow trúng vật thể khi rời Hormuz, không có thương vong (02/12, gCaptain); Iran đe dọa phá cảng dầu trong khu vực nếu Mỹ hoặc Israel tấn công hạ tầng năng lượng (02/12, Al Jazeera); Huang thừa nhận một số chip Nvidia bị chuyển sang Trung Quốc (02/12, TechCrunch); AWS đưa Claude vào trung tâm dữ liệu của khách hàng qua AWS AI Factories (02/12, TechCrunch).
+- Cập nhật diễn biến ngày 02/12 cho Hormuz và Iran–Israel/Mỹ.
+- Không đưa vào: tin Houthi và liên quân Saudi ngày 01–02/12 (France24 bị chặn truy cập; bài briefs.co là ngày 29/11); tin Zelensky về ngừng bắn dọc tiền tuyến (đã có từ 29/11); các bài CNBC, Bloomberg, KVIA và Amazon không đọc được nội dung.
+
 ## v1.4.14 — 02/12/2026
 
 - Thêm 7 tin trong khung 01/12 (07:30) – 02/12 (07:30) GMT+7: tấn công tàu ở Hormuz đạt mức kỷ lục, Trump nói sẽ nối lại không kích vào năm mới nếu không có thỏa thuận (01/12, ABC News); Houthi tấn công bằng drone nhà máy khí Khamis Mushait, Saudi (01/12, Gulf News); Kushner và Witkoff báo cáo kín cho thượng nghị sĩ về Ukraine (01/12, AP); Jensen Huang bị thẩm vấn kín trước hai ủy ban Hạ viện (01/12, CBS News); Mỹ cảnh báo doanh nghiệp về môi trường kinh doanh ở Trung Quốc (01/12, Bloomberg qua News-Tribune); Anthropic nói Claude chưa phát hành tìm điểm yếu lý thuyết trong mật mã hậu lượng tử (01/12, AP qua Kursiv, CNBC); Qatar nói vẫn nỗ lực khôi phục đàm phán Mỹ–Iran (01/12, Khaleej Times).
