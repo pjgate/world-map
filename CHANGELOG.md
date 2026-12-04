@@ -5,6 +5,12 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.16 — 04/12/2026
+
+- Thêm 4 tin trong khung 03/12 (07:30) – 04/12 (07:30) GMT+7: IMO ghi nhận 151 vụ liên quan tàu ở Hormuz kể từ 28/2 với 26 thuyền viên thiệt mạng (03/12, gCaptain); tên lửa hành trình của Houthi nhắm Riyadh bị đánh chặn, mảnh vỡ làm bốn người bị thương (03/12, Al Jazeera); Trump nói Mỹ đang "đánh Iran tơi bời" bằng phong tỏa hải quân, Iran nói phong tỏa còn tệ hơn xung đột (03/12, Al Jazeera); Jensen Huang điều trần công khai trước Ủy ban Ngân hàng Thượng viện về kiểm soát xuất khẩu chip (03/12, Al Jazeera, chỉ xác minh phần giới thiệu phiên điều trần).
+- Cập nhật diễn biến ngày 03/12 cho Hormuz, Yemen/Biển Đỏ và Iran–Israel/Mỹ.
+- Không đưa vào: tin Ukraine (nguồn urgent.news là bản viết lại bằng AI, ghi chú có thể sai; Rubio, Washington Times không đọc được); tin CNBC về chip Nvidia và vệ tinh Trung Quốc (không đọc được bài); Anthropic không có tin nào trong khung đọc được nội dung; giá dầu ngày 03/12 chưa có bài đọc được.
+
 ## v1.4.15 — 03/12/2026
 
 - Thêm 4 tin trong khung 02/12 (07:30) – 03/12 (07:30) GMT+7: tàu LNG Glasgow trúng vật thể khi rời Hormuz, không có thương vong (02/12, gCaptain); Iran đe dọa phá cảng dầu trong khu vực nếu Mỹ hoặc Israel tấn công hạ tầng năng lượng (02/12, Al Jazeera); Huang thừa nhận một số chip Nvidia bị chuyển sang Trung Quốc (02/12, TechCrunch); AWS đưa Claude vào trung tâm dữ liệu của khách hàng qua AWS AI Factories (02/12, TechCrunch).
