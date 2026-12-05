@@ -150,10 +150,11 @@ main{position:relative;overflow:hidden;background:var(--sea)}
    DỮ LIỆU — sửa ở đây khi cần cập nhật. Mã nước = mã số ISO 3166-1
    (ví dụ Việt Nam = "704"), trùng với id trong world-atlas.
    ===================================================================== */
-const VERSION = '1.4.16';
-const UPDATED = '04/12/2026';
+const VERSION = '1.4.17';
+const UPDATED = '05/12/2026';
 /* Ghi chú phiên bản (mới nhất ở trên) — đồng bộ với CHANGELOG.md */
 const CHANGELOG = [
+  ['1.4.17','05/12/2026','Cập nhật ngày: Iran nói mìn hải quân đánh trúng ba tàu dầu ở Hormuz, Brent về khoảng 92 USD; Huang sẽ điều trần kín ngày 10/12; quy định mới về giấy phép chip AI với 5 nước; FT cảnh báo mô hình Anthropic và OpenAI dễ bị hacker nhà nước tấn công; Pháp và Anh tố Nga trì hoãn đàm phán.'],
   ['1.4.16','04/12/2026','Cập nhật ngày: IMO ghi nhận 151 vụ liên quan tàu ở Hormuz với 26 thuyền viên thiệt mạng; Houthi nhắm tên lửa vào Riyadh; Trump nói sẽ "đánh Iran tơi bời" bằng phong tỏa; Huang điều trần trước Thượng viện.'],
   ['1.4.15','03/12/2026','Cập nhật ngày: tàu LNG trúng vật thể khi rời Hormuz; Iran đe dọa phá cảng dầu trong khu vực; Huang thừa nhận chip lọt sang Trung Quốc; AWS đưa Claude vào trung tâm dữ liệu riêng.'],
   ['1.4.14','02/12/2026','Cập nhật ngày: tấn công tàu ở Hormuz đạt mức kỷ lục, Houthi tấn công nhà máy khí Saudi, Huang bị thẩm vấn kín, Mỹ cảnh báo doanh nghiệp về Trung Quốc, Anthropic tìm điểm yếu lý thuyết trong mật mã hậu lượng tử.'],
@@ -205,7 +206,7 @@ const BLOCS = {
 
 /* level: critical | high | elevated | watch ; status: 'active' | 'ceasefire' */
 const CONFLICTS = [
-  {name:'Nga – Ukraine', level:'critical', status:'active', changed:'2026-12-01', since:'02/2022', at:[37.5,48.2], countries:['804','643'], killed:64439,
+  {name:'Nga – Ukraine', level:'critical', status:'active', changed:'2026-12-04', since:'02/2022', at:[37.5,48.2], countries:['804','643'], killed:64439,
    note:'Ngày 1/12: Kushner và Witkoff báo cáo kín cho thượng nghị sĩ về đàm phán; Ngoại trưởng Rubio nói đàm phán chưa mang lại kết quả (AP). Ngày 30/11: Ngoại trưởng Nga Lavrov nói Nga sẵn sàng đàm phán nhưng không đình chỉ chiến dịch quân sự trong lúc đàm phán (Xinhua). Xung đột đẫm máu nhất năm 2026, số người chết gấp hơn 13 lần bất kỳ cuộc chiến nào khác. Ngày 23/11 Ukraine dùng drone biển đánh chìm tàu hộ tống Nga Merkury gần Benghazi (Libya); đàm phán do Mỹ làm trung gian chưa có đột phá. Ngày 25/11 Reuters (dẫn FT, chưa được xác minh) đưa tin chính quyền Mỹ âm thầm gác đề xuất dùng hợp tác kinh doanh làm động lực để Nga chấm dứt chiến tranh. Ngày 27/11 Ngoại trưởng Ukraine công bố đề xuất ngừng bắn trên Biển Đen và đang chờ Nga phản hồi. Ngày 29/11 Zelensky nói Ukraine sẵn sàng ngừng bắn dọc tuyến chiến sự hiện tại và tiếp tục đàm phán (Anews, UNITED24).'},
   {name:'Iran – Israel / Mỹ', level:'critical', status:'active', changed:'2026-12-03', since:'28/02/2026', at:[54.5,28.5], countries:['364','376'], killed:3859,
    note:'Ngày 3/12: Trump nói Mỹ đang "đánh Iran tơi bời" bằng phong tỏa hải quân; Iran nói phong tỏa còn tệ hơn xung đột quân sự và bắn rơi một máy bay trinh sát không người lái gần eo Hormuz (Al Jazeera). Ngày 2/12: quan chức quân sự Iran đe dọa "phá hủy các cảng dầu" trong khu vực nếu Mỹ hoặc Israel tấn công hạ tầng năng lượng Iran; Chủ tịch Quốc hội Ghalibaf nói phong tỏa hải quân của Mỹ và tình trạng "không chiến tranh, không hòa bình" không thể kéo dài (Al Jazeera). Ngày 1/12: Qatar, quốc gia trung gian, nói vẫn nỗ lực khôi phục đàm phán Mỹ–Iran (Khaleej Times). Ngày 30/11: Mohsen Rezaei cảnh báo đáp trả có thể gây "khủng hoảng kinh tế lớn nhất thế kỷ"; tỷ giá chợ đổi tiền khoảng 3 triệu rial/USD, mức thấp kỷ lục (CBS News). Từ tháng 9 chủ yếu giao tranh trên biển; tháng 11 lan lại vào đất liền. Ngày 18/11 Iran tấn công Kuwait và Bahrain sau khi Mỹ đánh đảo Qeshm. Tuần 16–23/11 có khoảng 10 tàu dầu bị tấn công ở Hormuz; ngày 23/11 Iran tuyên bố sẽ dùng mọi công cụ chống phong tỏa hải quân của Mỹ. Ngày 26/11 drone Iran tấn công Kuwait làm hai công dân Ý làm việc cho Rheinmetall thiệt mạng (theo Bloomberg dẫn ANSA). Ngày 27/11 Iran phủ nhận mọi chiến dịch ở Kuwait; Kuwait nói hai người Ý là kỹ thuật viên của Rheinmetall Italia (Gulf News).'},
@@ -249,8 +250,8 @@ const CONFLICTS = [
 
 /* status: blocked | high | moderate | normal | watch | seasonal */
 const CHOKEPOINTS = [
-  {name:'Eo Hormuz', at:[56.4,26.5], status:'blocked', changed:'2026-12-03',
-   note:'Ngày 3/12: IMO cập nhật dữ liệu ghi nhận 151 vụ liên quan tàu thuyền kể từ 28/2, 26 thuyền viên thiệt mạng; tháng 10 và 11 chiếm khoảng 38% tổng số (gCaptain). Cũng ngày 3/12, IRGC nói một tàu dầu "không tuân thủ" cháy sau khi trúng thủy lôi, nhưng chưa được cơ quan hàng hải độc lập xác nhận; CENTCOM nói phong tỏa đã chuyển hướng 163 tàu (CBS News). Ngày 2/12: tàu chở LNG Glasgow (treo cờ Liberia, chở hai thuyền viên Ấn Độ) trúng một vật thể không rõ nguồn gốc khi rời eo biển; UKMTO xác nhận (cảnh báo 229-26), không ai bị thương, mức thiệt hại chưa rõ. gCaptain nói đây là vụ tấn công thứ hai vào tàu ở Hormuz trong hai ngày, sau báo cáo tàu dầu Leader trúng drone ngày 1/12. Ngày 1/12: ABC News ghi nhận tấn công tàu ở Hormuz ở mức cao kỷ lục từ khi chiến tranh bắt đầu; Trump nói sẽ nối lại không kích vào năm mới nếu không đạt thỏa thuận. Ngày 30/11: CENTCOM cho biết đã phá hủy một tàu mặt nước không người lái của Iran đang chuẩn bị rải thủy lôi; IRGC nói hai tàu dầu trúng thủy lôi (ABC News). Bị Iran phong tỏa phần lớn từ 28/02/2026. Tàu đi theo hành lang có Mỹ hộ tống trung bình 38 lượt/ngày (19–21/11, theo JMIC), so với khoảng 138 lượt/ngày năm 2025. Số tàu ra vào vùng Vịnh 17–23/11 giảm hơn 40% so với đầu tháng; khoảng 218 tàu nằm chờ phía đông eo biển. JMIC giữ mức đe dọa "nghiêm trọng"; IMO ghi nhận 141 vụ việc, 25 thuyền viên thiệt mạng (23/11). Ngày 26/11 Iran tuyên bố tàu trúng thủy lôi trong eo biển; theo Straits, tuyên bố này chưa được cơ quan hàng hải nào xác nhận. Ngày 25/11 Iran thêm 26 tàu, chủ yếu tàu kéo, vào danh sách không tuân thủ (tổng 266 tàu đi qua không có phép của Tehran). Ngày 25/11 UKMTO báo một tàu dầu bị vật thể không rõ nguồn gốc phát nổ gần, cách Dubai khoảng 50 hải lý về phía tây, không có thiệt hại hay thương vong. Ngày 26/11 (CENTCOM, Al Jazeera 27/11) Mỹ bắn vô hiệu hóa tàu Pacific Archer cố phá phong tỏa, đây là tàu thứ 15 bị vô hiệu hóa công khai từ tháng 4.'},
+  {name:'Eo Hormuz', at:[56.4,26.5], status:'blocked', changed:'2026-12-04',
+   note:'Ngày 4/12: Reuters đưa tin IRGC nói mìn hải quân đánh trúng ba tàu dầu trong eo tối 3/12 (chưa xác minh); Al Jazeera (4/12) cho biết thỏa thuận 14 điểm tháng 6 đã sụp đổ. Ngày 3/12: IMO cập nhật dữ liệu ghi nhận 151 vụ liên quan tàu thuyền kể từ 28/2, 26 thuyền viên thiệt mạng; tháng 10 và 11 chiếm khoảng 38% tổng số (gCaptain). Cũng ngày 3/12, IRGC nói một tàu dầu "không tuân thủ" cháy sau khi trúng thủy lôi, nhưng chưa được cơ quan hàng hải độc lập xác nhận; CENTCOM nói phong tỏa đã chuyển hướng 163 tàu (CBS News). Ngày 2/12: tàu chở LNG Glasgow (treo cờ Liberia, chở hai thuyền viên Ấn Độ) trúng một vật thể không rõ nguồn gốc khi rời eo biển; UKMTO xác nhận (cảnh báo 229-26), không ai bị thương, mức thiệt hại chưa rõ. gCaptain nói đây là vụ tấn công thứ hai vào tàu ở Hormuz trong hai ngày, sau báo cáo tàu dầu Leader trúng drone ngày 1/12. Ngày 1/12: ABC News ghi nhận tấn công tàu ở Hormuz ở mức cao kỷ lục từ khi chiến tranh bắt đầu; Trump nói sẽ nối lại không kích vào năm mới nếu không đạt thỏa thuận. Ngày 30/11: CENTCOM cho biết đã phá hủy một tàu mặt nước không người lái của Iran đang chuẩn bị rải thủy lôi; IRGC nói hai tàu dầu trúng thủy lôi (ABC News). Bị Iran phong tỏa phần lớn từ 28/02/2026. Tàu đi theo hành lang có Mỹ hộ tống trung bình 38 lượt/ngày (19–21/11, theo JMIC), so với khoảng 138 lượt/ngày năm 2025. Số tàu ra vào vùng Vịnh 17–23/11 giảm hơn 40% so với đầu tháng; khoảng 218 tàu nằm chờ phía đông eo biển. JMIC giữ mức đe dọa "nghiêm trọng"; IMO ghi nhận 141 vụ việc, 25 thuyền viên thiệt mạng (23/11). Ngày 26/11 Iran tuyên bố tàu trúng thủy lôi trong eo biển; theo Straits, tuyên bố này chưa được cơ quan hàng hải nào xác nhận. Ngày 25/11 Iran thêm 26 tàu, chủ yếu tàu kéo, vào danh sách không tuân thủ (tổng 266 tàu đi qua không có phép của Tehran). Ngày 25/11 UKMTO báo một tàu dầu bị vật thể không rõ nguồn gốc phát nổ gần, cách Dubai khoảng 50 hải lý về phía tây, không có thiệt hại hay thương vong. Ngày 26/11 (CENTCOM, Al Jazeera 27/11) Mỹ bắn vô hiệu hóa tàu Pacific Archer cố phá phong tỏa, đây là tàu thứ 15 bị vô hiệu hóa công khai từ tháng 4.'},
   {name:'Eo Bab el-Mandeb', at:[43.4,12.6], status:'high', changed:'2026-11-29',
    note:'Houthi đe dọa và tấn công trở lại. Ngày 17/11/2026 có 44 lượt tàu đi qua. Sau khi liên quân Saudi đánh cảng Hodeidah, Houthi kêu gọi hãng tàu rút khỏi các cảng Biển Đỏ của Saudi và dọa tấn công Jeddah. Ngày 29/11 liên quân Saudi kêu gọi sơ tán cảng Ras Isa (Free Malaysia Today).'},
   {name:'Kênh đào Suez', at:[32.35,30.6], status:'moderate',
@@ -420,6 +421,30 @@ const CATS = {
   logistics:{c:'#1baf7a', t:'Logistics'}
 };
 const NEWS = [
+  {date:'2026-12-04', cat:'logistics', score:4, at:[56.4,26.5], countries:['364'],
+   title:'Iran nói mìn hải quân đánh trúng ba tàu dầu ở Hormuz; Brent giảm xuống khoảng 92 USD/thùng',
+   note:'Theo Reuters (đăng trên 3News, 4/12), IRGC nói mìn hải quân làm cháy ba tàu dầu trong eo Hormuz tối 3/12; Reuters chưa xác minh được. Brent giảm 84 cent xuống 92,10 USD/thùng sáng 4/12, sau khi giảm 2,5% hôm trước.',
+   src:'https://3news.com/news/world/iran-hormuz-tanker-mines-oil-falls'},
+  {date:'2026-12-04', cat:'logistics', score:4, at:[56.4,26.5], countries:['364','840'],
+   title:'Al Jazeera: Hormuz vẫn đóng cho đến khi Iran đạt bảy điều kiện; thỏa thuận 14 điểm tháng 6 đã sụp đổ',
+   note:'Phân tích của Al Jazeera (4/12) cho biết thỏa thuận 14 điểm tháng 6 (dỡ phong tỏa hải quân Mỹ đổi lấy việc Iran mở lại eo biển) đã sụp đổ. Ông Mohsen Rezaei nói eo biển sẽ đóng đến khi Iran đạt đủ bảy điều kiện. Số lượt tàu qua Hormuz giảm 18,3% còn 107 trong tuần đến 29/11 (MarineTraffic).',
+   src:'https://aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next'},
+  {date:'2026-12-04', cat:'tech', score:5, at:[-77.04,38.9], countries:['840'],
+   title:'Jensen Huang sẽ điều trần kín trước Ủy ban Tình báo Hạ viện ngày 10/12',
+   note:'CBS News (4/12): Huang đồng ý phiên điều trần kín ngày 10/12 trước toàn thể Ủy ban Tình báo Hạ viện, sau khoảng 15 giờ làm việc với các nhà lập pháp trong tuần. Theo các nhà lập pháp, Tổng cố vấn Nvidia Tim Teter đã mâu thuẫn với lời Huang. Ông Huang gặp riêng Dân biểu Jim Himes khoảng 45 phút; phát ngôn viên của Dân biểu Rick Crawford gọi việc này là "không phù hợp".',
+   src:'https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-hearing/'},
+  {date:'2026-12-04', cat:'tech', score:4, at:[-77.04,38.9], countries:['840','156','360','458','702','764','076'],
+   title:'Quy định mới của Mỹ yêu cầu giấy phép xuất khẩu chip AI sang Indonesia, Malaysia, Singapore, Thái Lan và Brazil',
+   note:'ABC (4/12) dẫn Viện Tiến bộ (IFP): các đơn vị vận hành trung tâm dữ liệu có 90 ngày để xin phép. IFP cho rằng quy định có thể cắt khoảng một nửa lượng điện toán mới của Trung Quốc; Megaspeed (Singapore) bị nghi chuyển chip AI trái phép sang Trung Quốc.',
+   src:'https://www.abc.net.au/news/2026-12-04/china-ai-nvidia-compute-power-us-chip-export-controls/107457862'},
+  {date:'2026-12-04', cat:'tech', score:4, at:[-122.4,37.78], countries:['840','156'],
+   title:'FT: mô hình của Anthropic và OpenAI vẫn dễ bị hacker nhà nước, kể cả Trung Quốc, tấn công',
+   note:'Theo FT qua Reuters (4/12), các mô hình tiên phong của Anthropic và OpenAI được xếp ở mức bảo mật gần hoặc dưới cấp 3/5 theo chuẩn RAND. Reuters chưa xác minh được; hai công ty chưa phản hồi. NSA gọi các phát hiện của công ty AI là "mối đe dọa đáng kể" với mã hóa, nhưng nhóm quan chức Mỹ nói rủi ro không tức thời và lan rộng. Giám đốc khoa học Anthropic Jared Kaplan kêu gọi bên đánh giá độc lập được tiếp cận hệ thống nội bộ.',
+   src:'https://gvwire.com/2026/12/04/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports/'},
+  {date:'2026-12-04', cat:'conflict', score:3, at:[30.5,50.45], countries:['804','643','250','826'],
+   title:'Pháp và Anh tố Nga "trì hoãn" đàm phán, bác bỏ việc có cuộc gọi Macron–Burnham',
+   note:'Kyiv Independent (4/12): tuyên bố chung của Pháp và Anh cáo buộc Nga dùng chiêu trì hoãn đàm phán và tung thông tin sai lệch về một bản ghi cuộc gọi giữa Tổng thống Macron và Thủ tướng Anh Andy Burnham, thứ mà Điện Kremlin đã khai thác. Moskva triệu hai đại sứ Pháp và Anh; tuyên bố kêu gọi Nga tham gia vòng đàm phán kế tiếp.',
+   src:'https://kyivindependent.com/franco-british-joint-statement-lambasts-russia-for-blatant-stalling-tactics-on-peace-talks/'},
   {date:'2026-12-03', cat:'logistics', score:5, at:[56.4,26.5], countries:['364'],
    title:'IMO xác nhận 151 vụ liên quan tàu thuyền ở Hormuz kể từ 28/2; 26 thuyền viên thiệt mạng',
    note:'Theo gCaptain (3/12), dữ liệu sự cố của IMO cập nhật ngày 3/12 ghi nhận 151 vụ liên quan tàu thuyền kể từ 28/2 và 26 thuyền viên thiệt mạng. Tháng 10 và tháng 11 chiếm khoảng 38% tổng số vụ. Lượt tàu đi qua trong tuần đến 25/11 là 339, thấp hơn khoảng 65% so với trước chiến tranh.',
@@ -691,6 +716,12 @@ const NEWS = [
 ];
 
 const SOURCES = [
+  ['Huang điều trần kín ngày 10/12 — CBS News, 04/12/2026','https://www.cbsnews.com/news/nvidia-jensen-huang-house-intelligence-committee-hearing/'],
+  ['Quy định chip AI với 5 nước Đông Nam Á và Brazil — ABC, 04/12/2026','https://www.abc.net.au/news/2026-12-04/china-ai-nvidia-compute-power-us-chip-export-controls/107457862'],
+  ['Anthropic và OpenAI dễ bị hacker nhà nước tấn công (FT qua Reuters) — GV Wire, 04/12/2026','https://gvwire.com/2026/12/04/anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports/'],
+  ['Pháp–Anh tố Nga trì hoãn đàm phán — Kyiv Independent, 04/12/2026','https://kyivindependent.com/franco-british-joint-statement-lambasts-russia-for-blatant-stalling-tactics-on-peace-talks/'],
+  ['Mìn đánh trúng tàu dầu ở Hormuz, Brent giảm — Reuters qua 3News, 04/12/2026','https://3news.com/news/world/iran-hormuz-tanker-mines-oil-falls'],
+  ['Hormuz vẫn đóng, thỏa thuận tháng 6 sụp đổ — Al Jazeera, 04/12/2026','https://aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next'],
   ['IMO: 151 vụ liên quan tàu ở Hormuz — gCaptain, 03/12/2026','https://gcaptain.com/imo-confirms-more-than-150-ship-incidents-as-attacks-surge-around-strait-of-hormuz/'],
   ['Tên lửa Houthi nhắm Riyadh, bốn người bị thương — Al Jazeera, 03/12/2026','https://www.aljazeera.com/news/2026/12/3/four-hurt-in-saudi-arabia-as-debris-from-houthi-missile-hits-riyadh-tower'],
   ['Trump và phong tỏa Iran — Al Jazeera live, 03/12/2026','https://www.aljazeera.com/news/liveblog/2026/12/3/iran-war-live-tehran-threatens-to-hit-regional-energy-hubs-if-attacked'],

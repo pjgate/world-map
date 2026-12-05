@@ -5,6 +5,12 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.17 — 05/12/2026
+
+- Thêm 6 tin trong khung 04/12 (07:30) – 05/12 (07:30) GMT+7: Iran nói mìn hải quân đánh trúng ba tàu dầu ở Hormuz, Brent giảm về 92,10 USD (04/12, Reuters qua 3News); Al Jazeera ghi nhận thỏa thuận 14 điểm tháng 6 đã sụp đổ (04/12); Jensen Huang sẽ điều trần kín trước Ủy ban Tình báo Hạ viện ngày 10/12 (04/12, CBS News); quy định mới yêu cầu giấy phép xuất khẩu chip AI sang Indonesia, Malaysia, Singapore, Thái Lan và Brazil (04/12, ABC); FT cho rằng mô hình của Anthropic và OpenAI vẫn dễ bị hacker nhà nước tấn công (04/12, GV Wire/Reuters); Pháp và Anh tố Nga trì hoãn đàm phán (04/12, Kyiv Independent).
+- Cập nhật diễn biến ngày 04/12 cho xung đột Nga–Ukraine và eo Hormuz.
+- Không đưa vào: Anthropic được thêm vào Nasdaq-100 (thông tin chỉ về chỉ số giao dịch); tin giá dầu từ CNBC không đọc được bài; Claude Code có bản cập nhật nhỏ (không phải tin vĩ mô).
+
 ## v1.4.16 — 04/12/2026
 
 - Thêm 4 tin trong khung 03/12 (07:30) – 04/12 (07:30) GMT+7: IMO ghi nhận 151 vụ liên quan tàu ở Hormuz kể từ 28/2 với 26 thuyền viên thiệt mạng (03/12, gCaptain); tên lửa hành trình của Houthi nhắm Riyadh bị đánh chặn, mảnh vỡ làm bốn người bị thương (03/12, Al Jazeera); Trump nói Mỹ đang "đánh Iran tơi bời" bằng phong tỏa hải quân, Iran nói phong tỏa còn tệ hơn xung đột (03/12, Al Jazeera); Jensen Huang điều trần công khai trước Ủy ban Ngân hàng Thượng viện về kiểm soát xuất khẩu chip (03/12, Al Jazeera, chỉ xác minh phần giới thiệu phiên điều trần).
