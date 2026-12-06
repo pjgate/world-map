@@ -5,6 +5,12 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.18 — 06/12/2026
+
+- Thêm 5 tin trong khung 05/12 (07:30) – 06/12 (07:30) GMT+7: IRGC nói năm tàu dầu bốc cháy phía đông Hormuz, UKMTO ghi nhận ba tàu bị trúng đòn (05/12, GSM Global); Houthi bắn tên lửa trúng cầu tàu ở cảng Farasan, liên quân Saudi đáp trả (05/12, Al Jazeera, Jerusalem Post); bản ghi buổi phỏng vấn kín của Jensen Huang được hai ủy ban Hạ viện công bố (05/12, ABC7); Nga pháo kích Kyiv ngày thứ năm liên tiếp, Ukraine–EU–NATO kêu gọi đàm phán đa phương (05/12, Kyiv Post); Kremlin nói chờ châu Âu làm rõ lập trường (05/12, h.ua).
+- Cập nhật diễn biến ngày 05/12 cho Hormuz, Yemen/Biển Đỏ, Iran–Israel/Mỹ và Nga–Ukraine.
+- Không đưa vào: tin Anthropic trong khung (chỉ có thông báo sản phẩm ngày 02–04/12, đã có hoặc không có diễn biến chính trị mới); tin thuế quan (không tìm được bài trong khung); tin chip xuất khẩu sang Trung Quốc (quy định công bố 16/11; phát ngôn Trung Quốc ngày 04/12); bài Bloomberg và Washington Post về Huang và Pravda không đọc được nội dung.
+
 ## v1.4.17 — 05/12/2026
 
 - Thêm 6 tin trong khung 04/12 (07:30) – 05/12 (07:30) GMT+7: Iran nói mìn hải quân đánh trúng ba tàu dầu ở Hormuz, Brent giảm về 92,10 USD (04/12, Reuters qua 3News); Al Jazeera ghi nhận thỏa thuận 14 điểm tháng 6 đã sụp đổ (04/12); Jensen Huang sẽ điều trần kín trước Ủy ban Tình báo Hạ viện ngày 10/12 (04/12, CBS News); quy định mới yêu cầu giấy phép xuất khẩu chip AI sang Indonesia, Malaysia, Singapore, Thái Lan và Brazil (04/12, ABC); FT cho rằng mô hình của Anthropic và OpenAI vẫn dễ bị hacker nhà nước tấn công (04/12, GV Wire/Reuters); Pháp và Anh tố Nga trì hoãn đàm phán (04/12, Kyiv Independent).
