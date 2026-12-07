@@ -5,6 +5,12 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.19 — 07/12/2026
+
+- Thêm 4 tin trong khung 06/12 (07:30) – 07/12 (07:30) GMT+7: tàu bị tấn công quanh Musandam, JMIC giữ mức đe dọa "nghiêm trọng" (06/12, Al Jazeera); liên quân Saudi và Houthi trao đổi không kích (06/12, CGTN); Zelensky cảnh báo đợt tấn công mới nhắm hậu cần và năng lượng (06/12, LB.ua); Đài Loan cân nhắc siết kiểm soát chip AI (07/12, Taipei Times).
+- Cập nhật diễn biến ngày 06/12 cho Hormuz, Yemen/Biển Đỏ và Nga–Ukraine.
+- Không đưa vào: tin Anthropic và Nvidia/Huang trong khung (không tìm được bài kiểm chứng được); bài Bloomberg và NPR không đọc được; tin Pentagon ngừng dùng Claude (thuộc tháng 10/2026, ngoài khung).
+
 ## v1.4.18 — 06/12/2026
 
 - Thêm 5 tin trong khung 05/12 (07:30) – 06/12 (07:30) GMT+7: IRGC nói năm tàu dầu bốc cháy phía đông Hormuz, UKMTO ghi nhận ba tàu bị trúng đòn (05/12, GSM Global); Houthi bắn tên lửa trúng cầu tàu ở cảng Farasan, liên quân Saudi đáp trả (05/12, Al Jazeera, Jerusalem Post); bản ghi buổi phỏng vấn kín của Jensen Huang được hai ủy ban Hạ viện công bố (05/12, ABC7); Nga pháo kích Kyiv ngày thứ năm liên tiếp, Ukraine–EU–NATO kêu gọi đàm phán đa phương (05/12, Kyiv Post); Kremlin nói chờ châu Âu làm rõ lập trường (05/12, h.ua).
