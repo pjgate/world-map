@@ -5,6 +5,12 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.20 — 08/12/2026
+
+- Thêm 8 tin trong khung 07/12 (07:30) – 08/12 (07:30) GMT+7: UKMTO ghi nhận tàu LNG trúng vật thể khi rời Hormuz (07/12, gCaptain); Nga tấn công đêm 7/12 vào năng lượng và đường sắt, Ukrenergo cắt điện theo giờ ngày 8/12 (LB.ua); Israel không kích Gaza City giết một người Hamas và một thiếu nữ 16 tuổi (Naharnet/AFP); biểu tình do người ủng hộ Hezbollah dẫn dắt ngày thứ bảy (The New Arab); Huang sẽ điều trần kín ngày 10/12 (AP); Quốc hội xem xét ba dự luật siết chip (AFP); Brent khoảng 91 USD trong phiên 7/12 (Reuters); các tập đoàn Trung Quốc được cho là thuê chip Blackwell ở Mỹ (NBC qua Startup Fortune).
+- Cập nhật diễn biến ngày 07/12 cho Hormuz, Yemen/Biển Đỏ, Iran–Israel/Mỹ, Nga–Ukraine, Gaza và Liban.
+- Không đưa vào: tin Anthropic trong khung (chỉ có sự cố dịch vụ Claude ngày 7/12, không phải tin vĩ mô); bài Bloomberg về vụ kiện hội đồng Nvidia và bài WaPo không đọc được; straits.live và US News không truy cập được; tin Taiwan siết chip đã có ở v1.4.19; tin Drop Site về F-16 có tiêu đề không khớp nội dung CENTCOM nên bỏ.
+
 ## v1.4.19 — 07/12/2026
 
 - Thêm 4 tin trong khung 06/12 (07:30) – 07/12 (07:30) GMT+7: tàu bị tấn công quanh Musandam, JMIC giữ mức đe dọa "nghiêm trọng" (06/12, Al Jazeera); liên quân Saudi và Houthi trao đổi không kích (06/12, CGTN); Zelensky cảnh báo đợt tấn công mới nhắm hậu cần và năng lượng (06/12, LB.ua); Đài Loan cân nhắc siết kiểm soát chip AI (07/12, Taipei Times).
