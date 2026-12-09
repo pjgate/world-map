@@ -5,6 +5,12 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.21 — 09/12/2026
+
+- Thêm 5 tin trong khung 08/12 (07:30) – 09/12 (07:30) GMT+7: Anthropic cấm dùng Claude phá mã hóa phổ biến (The Block); Hezbollah kêu gọi đình công toàn quốc (Al Jazeera); Nvidia sửa hồ sơ SEC về cổ phiếu của Huang (Fortune); Nga tấn công năng lượng ở 11 vùng Ukraine (Ukrinform); drone Houthi làm cháy trạm xăng ở Saudi (The National).
+- Cập nhật diễn biến ngày 08/12 cho Hormuz (Qatar xác nhận tàu LNG cháy), Nga–Ukraine, Yemen/Biển Đỏ và Liban.
+- Không đưa vào: tin Gaza và Iran–Mỹ trong khung không đủ nguồn đọc được (Bloomberg và Brecorder bị chặn); giá Brent 89,34 USD từ Narrowit không dùng vì nguồn chưa đủ uy tín và lệch với số Reuters đã ghi.
+
 ## v1.4.20 — 08/12/2026
 
 - Thêm 8 tin trong khung 07/12 (07:30) – 08/12 (07:30) GMT+7: UKMTO ghi nhận tàu LNG trúng vật thể khi rời Hormuz (07/12, gCaptain); Nga tấn công đêm 7/12 vào năng lượng và đường sắt, Ukrenergo cắt điện theo giờ ngày 8/12 (LB.ua); Israel không kích Gaza City giết một người Hamas và một thiếu nữ 16 tuổi (Naharnet/AFP); biểu tình do người ủng hộ Hezbollah dẫn dắt ngày thứ bảy (The New Arab); Huang sẽ điều trần kín ngày 10/12 (AP); Quốc hội xem xét ba dự luật siết chip (AFP); Brent khoảng 91 USD trong phiên 7/12 (Reuters); các tập đoàn Trung Quốc được cho là thuê chip Blackwell ở Mỹ (NBC qua Startup Fortune).
