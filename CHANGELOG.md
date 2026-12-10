@@ -5,6 +5,12 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.22 — 10/12/2026
+
+- Thêm 7 tin trong khung 09/12 (07:30) – 10/12 (07:30) GMT+7: Houthi tấn công Kingdom Tower ở Riyadh (AP); Nga không kích Zaporizhzhia và vùng Kyiv (AP, Euronews); JMIC nâng mức đe dọa vịnh Oman (Bloomberg qua Insurance Journal); Nvidia hoãn nộp 10-Q, xem xét lô hàng chip sang Đài Loan (Stocktwits); điều khoản kiểm soát chip AI vào dự luật quốc phòng Mỹ (CNBC, chỉ từ tiêu đề); Việt Nam nói hoàn tất đàm phán thương mại với Mỹ (AP); Mexico phụ thuộc thỏa thuận thương mại cho cuộc gặp tại G20 (Reuters).
+- Cập nhật diễn biến ngày 09/12 cho Nga–Ukraine, Yemen/Biển Đỏ và Hormuz.
+- Không đưa vào: tin Anthropic trong khung (đã có mục 09/12); tin Gaza (Middle East Monitor không tải được); Bloomberg về EU gặp Tập tại G20 (bị chặn).
+
 ## v1.4.21 — 09/12/2026
 
 - Thêm 5 tin trong khung 08/12 (07:30) – 09/12 (07:30) GMT+7: Anthropic cấm dùng Claude phá mã hóa phổ biến (The Block); Hezbollah kêu gọi đình công toàn quốc (Al Jazeera); Nvidia sửa hồ sơ SEC về cổ phiếu của Huang (Fortune); Nga tấn công năng lượng ở 11 vùng Ukraine (Ukrinform); drone Houthi làm cháy trạm xăng ở Saudi (The National).
