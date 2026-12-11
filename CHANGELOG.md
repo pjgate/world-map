@@ -5,6 +5,12 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.23 — 11/12/2026
+
+- Thêm 7 tin trong khung 10/12 (07:30) – 11/12 (07:30) GMT+7: Mỹ họp kín với ngành vận tải ở London (The National); Reuters về thúc đẩy lưu lượng Hormuz (BOE Report); Huang nói Nvidia sẽ ngừng bán chip cho nhà cung cấp đám mây khu vực ngoài Mỹ (NPR); Nvidia cắt lương Huang còn 1 USD (Al Jazeera); Claude Duet hết danh sách chờ (9to5Mac, SiliconANGLE); NSA và Nhà Trắng về phát hiện mật mã của AI (Malwarebytes); Ukraine, Mỹ và châu Âu thống nhất lập trường đàm phán (Al Jazeera).
+- Cập nhật diễn biến ngày 10/12 cho Hormuz (chokepoint) và Nga–Ukraine (xung đột).
+- Không đưa vào: tin Bloomberg về Huang, Trung Quốc đáp trả luật quốc phòng và tàu chở dầu ngại nhận hàng (bị chặn truy cập); tin Iran nói hai tàu nổ gần Hormuz (chỉ dựa trên nguồn thứ cấp, chưa được xác nhận); tin dầu và thương mại chưa tìm được bài đọc trong khung thời gian.
+
 ## v1.4.22 — 10/12/2026
 
 - Thêm 7 tin trong khung 09/12 (07:30) – 10/12 (07:30) GMT+7: Houthi tấn công Kingdom Tower ở Riyadh (AP); Nga không kích Zaporizhzhia và vùng Kyiv (AP, Euronews); JMIC nâng mức đe dọa vịnh Oman (Bloomberg qua Insurance Journal); Nvidia hoãn nộp 10-Q, xem xét lô hàng chip sang Đài Loan (Stocktwits); điều khoản kiểm soát chip AI vào dự luật quốc phòng Mỹ (CNBC, chỉ từ tiêu đề); Việt Nam nói hoàn tất đàm phán thương mại với Mỹ (AP); Mexico phụ thuộc thỏa thuận thương mại cho cuộc gặp tại G20 (Reuters).
