@@ -5,6 +5,12 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.24 — 12/12/2026
+
+- Thêm 6 tin trong khung 11/12 (07:30) – 12/12 (07:30) GMT+7: Iran cấm tàu gọi cảng Israel qua Hormuz (Maritime Executive); IRGC nói tàu dầu trúng mìn (GSM Global); Trump nói Putin đồng ý ngừng bắn dịp lễ (RFE/RL); xe bom ở Kyiv và tấn công xe buýt Zaporizhzhia (RFE/RL); Hạ viện thông qua nghị quyết quyền lực chiến tranh Iran (Just Security); Anthropic nâng đánh giá rủi ro lệch chuẩn AI (Al Jazeera).
+- Cập nhật diễn biến 11/12 cho Hormuz (chokepoint), Nga–Ukraine và Iran–Israel/Mỹ (xung đột).
+- Không đưa vào: giá dầu (nguồn Celsmar là bài do AI tạo, số Brent chưa khớp giữa các nguồn); tin thương mại Mỹ–Trung trước G20 (Washington Times không tải được); tin Huang và chip ngoài Mỹ ngày 11/12 (đã có trong bản 1.4.23); tin Nhật triển khai tên lửa ở Hokkaido (chưa đọc được bài gốc).
+
 ## v1.4.23 — 11/12/2026
 
 - Thêm 7 tin trong khung 10/12 (07:30) – 11/12 (07:30) GMT+7: Mỹ họp kín với ngành vận tải ở London (The National); Reuters về thúc đẩy lưu lượng Hormuz (BOE Report); Huang nói Nvidia sẽ ngừng bán chip cho nhà cung cấp đám mây khu vực ngoài Mỹ (NPR); Nvidia cắt lương Huang còn 1 USD (Al Jazeera); Claude Duet hết danh sách chờ (9to5Mac, SiliconANGLE); NSA và Nhà Trắng về phát hiện mật mã của AI (Malwarebytes); Ukraine, Mỹ và châu Âu thống nhất lập trường đàm phán (Al Jazeera).
