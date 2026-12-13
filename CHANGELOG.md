@@ -5,6 +5,13 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.25 — 13/12/2026
+
+- Thêm 6 tin trong khung 12/12 (07:30) – 13/12 (07:30) GMT+7: Kremlin xác nhận hai đợt ngừng bắn dịp lễ (Al Jazeera); Iran mở rộng tấn công tàu sang vịnh Oman (Investing.com); lưu lượng Hormuz giảm khoảng 80% (Türkiye Today); Brent chốt 84,77 USD (FinanceFeeds); liên quân Saudi chặn tên lửa Houthi nhắm Riyadh (Al Jazeera); Iran cắt điện luân phiên (Al Jazeera).
+- Cập nhật diễn biến 12/12 cho Hormuz (chokepoint), Nga–Ukraine và Yemen/Biển Đỏ (xung đột).
+- Xoá tin cũ hơn 30 ngày (tin 12/11).
+- Không thêm tin mới về Nvidia/Jensen Huang hoặc Anthropic trong khung 12/12–13/12: các bài tìm được đều đã có trong app hoặc nằm ngoài khung.
+
 ## v1.4.24 — 12/12/2026
 
 - Thêm 6 tin trong khung 11/12 (07:30) – 12/12 (07:30) GMT+7: Iran cấm tàu gọi cảng Israel qua Hormuz (Maritime Executive); IRGC nói tàu dầu trúng mìn (GSM Global); Trump nói Putin đồng ý ngừng bắn dịp lễ (RFE/RL); xe bom ở Kyiv và tấn công xe buýt Zaporizhzhia (RFE/RL); Hạ viện thông qua nghị quyết quyền lực chiến tranh Iran (Just Security); Anthropic nâng đánh giá rủi ro lệch chuẩn AI (Al Jazeera).
