@@ -5,6 +5,12 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.26 — 14/12/2026
+
+- Thêm 5 tin trong khung 13/12 (07:30) – 14/12 (07:30) GMT+7: IRGC nói tàu dầu trúng mìn ở Hormuz (AP); Saudi phá hủy drone Houthi nhắm Riyadh, giao tranh Taiz (Al Jazeera); Claude gắn cờ lời đe dọa đánh bom giáo đường ở Texas (Jerusalem Post); đối thoại AI Mỹ – Trung đình trệ, kiểm soát chip trong NDAA (Chip Dispatch).
+- Cập nhật diễn biến 13/12 cho Hormuz (chokepoint) và Yemen/Biển Đỏ (xung đột).
+- Không có tin mới đạt tiêu chí về Nga–Ukraine trong khung thời gian nên giữ nguyên.
+
 ## v1.4.25 — 13/12/2026
 
 - Thêm 6 tin trong khung 12/12 (07:30) – 13/12 (07:30) GMT+7: Kremlin xác nhận hai đợt ngừng bắn dịp lễ (Al Jazeera); Iran mở rộng tấn công tàu sang vịnh Oman (Investing.com); lưu lượng Hormuz giảm khoảng 80% (Türkiye Today); Brent chốt 84,77 USD (FinanceFeeds); liên quân Saudi chặn tên lửa Houthi nhắm Riyadh (Al Jazeera); Iran cắt điện luân phiên (Al Jazeera).
