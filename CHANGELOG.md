@@ -5,6 +5,12 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.27 — 15/12/2026
+
+- Thêm 6 tin trong khung 14/12 (07:30) – 15/12 (07:30) GMT+7: hai tàu dầu bị đánh ở Hormuz (investingLive, Cyprus Mail); tàu dhow UAE Emirates 5 bị tấn công (AFP qua edition.mv); Nga công bố ngừng bắn dịp lễ 24–26/12, 1/1 và 6–8/1 (CBS News, Militarnyi); Houthi nói không kích Saudi trúng bệnh viện Hodeidah, chưa xác minh (Reuters qua TimesLIVE); Hawley đưa dự luật cấm xuất khẩu AI sang Trung Quốc (Wisevoter).
+- Cập nhật diễn biến 14/12 cho Hormuz (chokepoint), Iran – Israel/Mỹ, Nga – Ukraine và Yemen/Biển Đỏ.
+- Không tìm thấy tin mới về Nvidia/Jensen Huang hoặc Anthropic trong khung thời gian; đọc không được bài Japan Times (phát biểu của đại diện thương mại Mỹ về chip).
+
 ## v1.4.26 — 14/12/2026
 
 - Thêm 5 tin trong khung 13/12 (07:30) – 14/12 (07:30) GMT+7: IRGC nói tàu dầu trúng mìn ở Hormuz (AP); Saudi phá hủy drone Houthi nhắm Riyadh, giao tranh Taiz (Al Jazeera); Claude gắn cờ lời đe dọa đánh bom giáo đường ở Texas (Jerusalem Post); đối thoại AI Mỹ – Trung đình trệ, kiểm soát chip trong NDAA (Chip Dispatch).
