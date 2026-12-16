@@ -5,6 +5,12 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.28 — 16/12/2026
+
+- Thêm 8 tin trong khung 15/12 (07:30) – 16/12 (07:30) GMT+7: tàu LNG Al Kharsaah của Qatar trúng vật thể ở Hormuz (gCaptain); Nga và Ukraine bắt đầu trao đổi tù binh 500 người mỗi bên (CBS News, Al Jazeera); liên quân chặn drone Houthi nhắm Riyadh (Reuters qua Geo.tv); Rezaei đe dọa căn cứ Mỹ và Israel (Democracy Now); Nvidia tạm ngừng giao một số chip AI sang Trung Quốc (Reuters qua Tom's Hardware); Việt Nam – Mỹ công bố thỏa thuận thương mại tại G20 (The Star); Brent 83,80 USD (Invezz); tiêu đề CNBC về giám đốc an ninh mạng và cổ phiếu Anthropic (chỉ đọc được tiêu đề).
+- Cập nhật diễn biến 15/12 cho Hormuz (chokepoint), Nga–Ukraine, Iran–Israel/Mỹ và Yemen/Biển Đỏ (xung đột).
+- Không đưa vào tin Bloomberg, Japan Times và Nikkei vì không đọc được; không đưa tin Anthropic–GSA vì bài gốc đề ngày 28/10.
+
 ## v1.4.27 — 15/12/2026
 
 - Thêm 6 tin trong khung 14/12 (07:30) – 15/12 (07:30) GMT+7: hai tàu dầu bị đánh ở Hormuz (investingLive, Cyprus Mail); tàu dhow UAE Emirates 5 bị tấn công (AFP qua edition.mv); Nga công bố ngừng bắn dịp lễ 24–26/12, 1/1 và 6–8/1 (CBS News, Militarnyi); Houthi nói không kích Saudi trúng bệnh viện Hodeidah, chưa xác minh (Reuters qua TimesLIVE); Hawley đưa dự luật cấm xuất khẩu AI sang Trung Quốc (Wisevoter).
