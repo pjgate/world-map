@@ -5,6 +5,13 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.29 — 17/12/2026
+
+- Thêm 9 tin trong khung 16/12 (07:30) – 17/12 (07:30) GMT+7: nhiều tàu bị drone trúng ở Vịnh và Hormuz, VLCC Mulberry cháy với ba thuyền viên mất tích (Maritime Executive); tàu bị trúng đạn chìm gần Djibouti (Al Jazeera); Iran nói có lệnh phá phong tỏa hải quân Mỹ (Al Jazeera); Houthi nói sáu đợt tấn công vào Ả Rập Xê Út (The New Arab); tên lửa Nga đánh Kyiv làm ít nhất 7 người chết và hai bên trao đổi 1.000 tù binh (Just Security); Iraq được báo ra lệnh giải tán ba lữ đoàn Kataib Hezbollah (Reuters qua Just Security); Jensen Huang thừa nhận thêm quan hệ, cổ phiếu Nvidia 119,22 USD (Al Jazeera); Trump nói sẵn sàng xuất khẩu thêm chip sang Trung Quốc (CNBC, chỉ đọc được tiêu đề); Anthropic báo cáo 43.000 tác tử Claude nội bộ (The Rundown AI).
+- Cập nhật diễn biến 16/12 cho Hormuz, Bab el-Mandeb (chokepoint), Nga–Ukraine, Iran–Israel/Mỹ và Yemen/Biển Đỏ (xung đột).
+- Xoá tin cũ hơn 30 ngày (trước 17/11/2026).
+- Không đưa vào tin Brent (không tìm được bài tháng 12/2026 đáng tin) và tin Anthropic–Lầu Năm Góc (bài đọc được đề ngày 05/10/2026, ngoài khung); bài CNBC về chip và Invezz không đọc được toàn văn.
+
 ## v1.4.28 — 16/12/2026
 
 - Thêm 8 tin trong khung 15/12 (07:30) – 16/12 (07:30) GMT+7: tàu LNG Al Kharsaah của Qatar trúng vật thể ở Hormuz (gCaptain); Nga và Ukraine bắt đầu trao đổi tù binh 500 người mỗi bên (CBS News, Al Jazeera); liên quân chặn drone Houthi nhắm Riyadh (Reuters qua Geo.tv); Rezaei đe dọa căn cứ Mỹ và Israel (Democracy Now); Nvidia tạm ngừng giao một số chip AI sang Trung Quốc (Reuters qua Tom's Hardware); Việt Nam – Mỹ công bố thỏa thuận thương mại tại G20 (The Star); Brent 83,80 USD (Invezz); tiêu đề CNBC về giám đốc an ninh mạng và cổ phiếu Anthropic (chỉ đọc được tiêu đề).
