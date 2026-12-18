@@ -5,6 +5,13 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.30 — 18/12/2026
+
+- Thêm 9 tin trong khung 17/12 (07:30) – 18/12 (07:30) GMT+7: Reuters ghi nhận kỷ lục ít nhất tám tàu dầu bị trúng đòn trong 24 giờ, Djibouti nói bảy người mất tích sau vụ tàu Lilac (Al Jazeera); Brent lên 88,05 USD (Capital Street FX); lệnh ngừng bắn dịp lễ của Nga gồm cả Biển Đen (MarineLink); không kích Kharkiv và Zaporizhzhia, EU thông qua gói trừng phạt thứ 22 (Al Jazeera); Trump nói sẵn sàng mở rộng xuất khẩu chip, Lutnick điều trần về chip Nvidia; NYT và WSJ đưa tin Jensen Huang có quan hệ với nhiều phụ nữ nước ngoài (ABC Australia); Anthropic ra mắt danh mục conjectures sinh học (SiliconANGLE).
+- Cập nhật diễn biến 17/12 cho Hormuz (IMO: 169 vụ, 27 thuyền viên tử vong), Nga–Ukraine và Iran–Israel/Mỹ (xung đột).
+- Xoá tin cũ hơn 30 ngày (tin 17/11/2026 về drone nhắm đường ống Đông–Tây).
+- Bỏ qua các bài CNBC, Washington Times, UANI và NPR vì không đọc được toàn văn; tin Houthi tấn công Riyadh/Jeddah không đưa vào vì các bài tìm được đề ngày 14–15/12, ngoài khung.
+
 ## v1.4.29 — 17/12/2026
 
 - Thêm 9 tin trong khung 16/12 (07:30) – 17/12 (07:30) GMT+7: nhiều tàu bị drone trúng ở Vịnh và Hormuz, VLCC Mulberry cháy với ba thuyền viên mất tích (Maritime Executive); tàu bị trúng đạn chìm gần Djibouti (Al Jazeera); Iran nói có lệnh phá phong tỏa hải quân Mỹ (Al Jazeera); Houthi nói sáu đợt tấn công vào Ả Rập Xê Út (The New Arab); tên lửa Nga đánh Kyiv làm ít nhất 7 người chết và hai bên trao đổi 1.000 tù binh (Just Security); Iraq được báo ra lệnh giải tán ba lữ đoàn Kataib Hezbollah (Reuters qua Just Security); Jensen Huang thừa nhận thêm quan hệ, cổ phiếu Nvidia 119,22 USD (Al Jazeera); Trump nói sẵn sàng xuất khẩu thêm chip sang Trung Quốc (CNBC, chỉ đọc được tiêu đề); Anthropic báo cáo 43.000 tác tử Claude nội bộ (The Rundown AI).
