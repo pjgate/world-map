@@ -5,6 +5,13 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.31 — 19/12/2026
+
+- Thêm 7 tin trong khung 18/12 (07:30) – 19/12 (07:30) GMT+7: TechCrunch đưa tin Anthropic hoãn huấn luyện mô hình tiên phong ít nhất sáu tuần; Bloomberg Law nói Bessent trao đổi với hội đồng Nvidia (thư ngày 16/12); Euronews ghi nhận cổ phiếu Nvidia tăng 11,75% sau phát biểu của Lutnick; CBS News ghi nhận Ukraine lại tấn công cầu Kerch (cáo buộc chưa được xác nhận); Business Standard đưa tin tàu chở 15 thuyền viên Ấn Độ bị tấn công ở Hormuz; Gulf News ghi Brent khoảng 89,54 USD; The Daily Star đưa tin IRGC nói bốn tàu trúng thủy lôi (chưa xác minh) và Araghchi nói chưa có đàm phán nghiêm túc.
+- Cập nhật diễn biến cho Nga–Ukraine, Iran–Israel/Mỹ, Hormuz và Yemen/Biển Đỏ (xung đột, logistics).
+- Xoá 2 tin cũ hơn 30 ngày (ngày 18/11/2026).
+- Bỏ qua các bài Sahara Reporters, US News, CSMonitor, FDD, Pollar (tóm tắt do AI viết) và các bài Houthi/Dawn/Geo/Fox vì ngoài khung hoặc không đọc được; không thêm tin trùng với tin 16/12 về Nvidia ngừng giao chip.
+
 ## v1.4.30 — 18/12/2026
 
 - Thêm 9 tin trong khung 17/12 (07:30) – 18/12 (07:30) GMT+7: Reuters ghi nhận kỷ lục ít nhất tám tàu dầu bị trúng đòn trong 24 giờ, Djibouti nói bảy người mất tích sau vụ tàu Lilac (Al Jazeera); Brent lên 88,05 USD (Capital Street FX); lệnh ngừng bắn dịp lễ của Nga gồm cả Biển Đen (MarineLink); không kích Kharkiv và Zaporizhzhia, EU thông qua gói trừng phạt thứ 22 (Al Jazeera); Trump nói sẵn sàng mở rộng xuất khẩu chip, Lutnick điều trần về chip Nvidia; NYT và WSJ đưa tin Jensen Huang có quan hệ với nhiều phụ nữ nước ngoài (ABC Australia); Anthropic ra mắt danh mục conjectures sinh học (SiliconANGLE).
