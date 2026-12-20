@@ -5,6 +5,12 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.32 — 20/12/2026
+
+- Thêm 3 tin trong khung 19/12 (07:30) – 20/12 (07:30) GMT+7: Al Jazeera ghi nhận Houthi nói đánh trạm điện ở Jazan và kêu gọi sơ tán cảng Biển Đỏ của Saudi (19/12); Commerce thêm 47 thực thể nước ngoài vào danh sách đen xuất khẩu, gồm công ty liên quan vụ chuyển hướng chip Nvidia (ABC45, 19/12 giờ Mỹ); hội đồng Nvidia viết thư nói đưa Jensen Huang trở lại là không thể tránh (NYT qua SBS News, 20/12).
+- Cập nhật diễn biến Yemen/Biển Đỏ (xung đột). Không có diễn biến mới đủ điều kiện cho Hormuz, Brent, Nga–Ukraine hay thương mại trong khung này.
+- Xoá 8 tin cũ hơn 30 ngày (ngày 19/11/2026).
+
 ## v1.4.31 — 19/12/2026
 
 - Thêm 7 tin trong khung 18/12 (07:30) – 19/12 (07:30) GMT+7: TechCrunch đưa tin Anthropic hoãn huấn luyện mô hình tiên phong ít nhất sáu tuần; Bloomberg Law nói Bessent trao đổi với hội đồng Nvidia (thư ngày 16/12); Euronews ghi nhận cổ phiếu Nvidia tăng 11,75% sau phát biểu của Lutnick; CBS News ghi nhận Ukraine lại tấn công cầu Kerch (cáo buộc chưa được xác nhận); Business Standard đưa tin tàu chở 15 thuyền viên Ấn Độ bị tấn công ở Hormuz; Gulf News ghi Brent khoảng 89,54 USD; The Daily Star đưa tin IRGC nói bốn tàu trúng thủy lôi (chưa xác minh) và Araghchi nói chưa có đàm phán nghiêm túc.
