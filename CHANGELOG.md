@@ -5,6 +5,12 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.33 — 21/12/2026
+
+- Thêm 7 tin trong khung 20/12 (07:30) – 21/12 (07:30) GMT+7: UKMTO ghi nhận tàu hàng rời bị vật thể trúng ở Hormuz rồi bốc cháy (21/12 giờ VN); The National ghi nhận IRGC đe dọa tàu chuyển dầu ship-to-ship (20/12); liên quân Saudi xác nhận drone Houthi trúng công ty khí Khazeen ở Jeddah (20/12); Hezbollah biểu tình lớn ở Beirut, hai người chết (20/12); Thượng viện Mỹ thông qua dự luật kiểm soát xuất khẩu chip AI nhắm vào Trung Quốc (20/12); CNBC đưa tin Anthropic chặn dùng Claude để huấn luyện trước mô hình mới (20/12); Brent lên 90,60 USD (20/12).
+- Cập nhật diễn biến Hormuz, Iran–Mỹ, Yemen/Biển Đỏ và Hezbollah (xung đột). Nga–Ukraine và Gaza không có diễn biến xác nhận trong khung này; thương mại, GDP, xuất nhập khẩu không thuộc đợt cập nhật này.
+- Xoá 1 tin cũ hơn 30 ngày (ngày 20/11/2026).
+
 ## v1.4.32 — 20/12/2026
 
 - Thêm 3 tin trong khung 19/12 (07:30) – 20/12 (07:30) GMT+7: Al Jazeera ghi nhận Houthi nói đánh trạm điện ở Jazan và kêu gọi sơ tán cảng Biển Đỏ của Saudi (19/12); Commerce thêm 47 thực thể nước ngoài vào danh sách đen xuất khẩu, gồm công ty liên quan vụ chuyển hướng chip Nvidia (ABC45, 19/12 giờ Mỹ); hội đồng Nvidia viết thư nói đưa Jensen Huang trở lại là không thể tránh (NYT qua SBS News, 20/12).
