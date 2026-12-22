@@ -5,6 +5,12 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.34 — 22/12/2026
+
+- Thêm 8 tin trong khung 21/12 (07:30) – 22/12 (07:30) GMT+7: IRGC nói đang chuẩn bị phá phong tỏa hải quân Mỹ; drone trúng tàu SHT2 gần Al Faw (Iraq); đòn của Houthi vào cầu tàu cảng Jazan làm một công nhân thiệt mạng; Ukraine lại đánh cầu Kerch; Brent 90,57 USD; Thượng viện Mỹ thông qua nhất trí dự luật siết xuất khẩu chip AI; Nvidia giải thích việc đưa Jensen Huang trở lại; Anthropic ra bản hiến pháp v2 của Claude.
+- Cập nhật diễn biến Hormuz, Iran–Mỹ, Yemen/Biển Đỏ và Nga–Ukraine (xung đột). Thương mại, GDP, xuất nhập khẩu không thuộc đợt cập nhật này.
+- Không xoá tin nào: không có tin nào cũ hơn 30 ngày.
+
 ## v1.4.33 — 21/12/2026
 
 - Thêm 7 tin trong khung 20/12 (07:30) – 21/12 (07:30) GMT+7: UKMTO ghi nhận tàu hàng rời bị vật thể trúng ở Hormuz rồi bốc cháy (21/12 giờ VN); The National ghi nhận IRGC đe dọa tàu chuyển dầu ship-to-ship (20/12); liên quân Saudi xác nhận drone Houthi trúng công ty khí Khazeen ở Jeddah (20/12); Hezbollah biểu tình lớn ở Beirut, hai người chết (20/12); Thượng viện Mỹ thông qua dự luật kiểm soát xuất khẩu chip AI nhắm vào Trung Quốc (20/12); CNBC đưa tin Anthropic chặn dùng Claude để huấn luyện trước mô hình mới (20/12); Brent lên 90,60 USD (20/12).
