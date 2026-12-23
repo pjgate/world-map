@@ -5,6 +5,12 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.35 — 23/12/2026
+
+- Thêm 5 tin trong khung 22/12 (07:30) – 23/12 (07:30) GMT+7: Jensen Huang nói Nvidia chỉ bán cho đối tác đáng tin và cho thuê với khách khác; Anthropic cập nhật hiến pháp Claude cho tác nhân AI làm việc nhóm; Hạ viện và Thượng viện Mỹ đều thông qua luật siết xuất khẩu chip AI, Trung Quốc dọa đáp trả; CENTCOM vô hiệu hóa tàu Ken G (Panama) ở vịnh Oman; Ukraine nói không thấy dấu hiệu Nga chuẩn bị cho đợt ngừng bắn dịp lễ.
+- Cập nhật diễn biến Hormuz, Iran–Mỹ, Yemen/Biển Đỏ và Nga–Ukraine (xung đột). Thương mại, GDP, xuất nhập khẩu không thuộc đợt cập nhật này.
+- Xoá 1 tin cũ hơn 30 ngày (22/11/2026).
+
 ## v1.4.34 — 22/12/2026
 
 - Thêm 8 tin trong khung 21/12 (07:30) – 22/12 (07:30) GMT+7: IRGC nói đang chuẩn bị phá phong tỏa hải quân Mỹ; drone trúng tàu SHT2 gần Al Faw (Iraq); đòn của Houthi vào cầu tàu cảng Jazan làm một công nhân thiệt mạng; Ukraine lại đánh cầu Kerch; Brent 90,57 USD; Thượng viện Mỹ thông qua nhất trí dự luật siết xuất khẩu chip AI; Nvidia giải thích việc đưa Jensen Huang trở lại; Anthropic ra bản hiến pháp v2 của Claude.
