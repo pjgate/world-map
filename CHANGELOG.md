@@ -5,6 +5,13 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.36 — 24/12/2026
+
+- Thêm 3 tin trong khung 23/12 (07:30) – 24/12 (07:30) GMT+7: Al Jazeera đưa tin Nga pháo kích Kyiv và Zaporizhzhia trước lệnh ngừng bắn Giáng sinh; Euronews đưa tin IRGC nói ba tàu chở dầu nổ sau khi trúng thủy lôi ở Hormuz (chưa được CENTCOM hay UKMTO xác nhận); CBS News đưa tin Anthropic phát hành hai mẫu Claude mới có giới hạn về nghiên cứu AI.
+- Cập nhật diễn biến Nga–Ukraine, Iran–Israel/Mỹ và Hormuz (xung đột, logistics). Thương mại, GDP, xuất nhập khẩu không thuộc đợt cập nhật này.
+- Xoá 4 tin cũ hơn 30 ngày (ngày 23/11/2026).
+- Bỏ qua tin Nvidia về chủ quyền chip (Euronews, 24/12 giờ VN) vì trùng với tin 22/12 đã có; bài Euronews về Mỹ cảnh báo xung đột với Iran có thể leo thang không đọc được toàn văn.
+
 ## v1.4.35 — 23/12/2026
 
 - Thêm 5 tin trong khung 22/12 (07:30) – 23/12 (07:30) GMT+7: Jensen Huang nói Nvidia chỉ bán cho đối tác đáng tin và cho thuê với khách khác; Anthropic cập nhật hiến pháp Claude cho tác nhân AI làm việc nhóm; Hạ viện và Thượng viện Mỹ đều thông qua luật siết xuất khẩu chip AI, Trung Quốc dọa đáp trả; CENTCOM vô hiệu hóa tàu Ken G (Panama) ở vịnh Oman; Ukraine nói không thấy dấu hiệu Nga chuẩn bị cho đợt ngừng bắn dịp lễ.
