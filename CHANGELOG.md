@@ -5,6 +5,12 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.37 — 25/12/2026
+
+- Thêm 4 tin trong khung 24/12 (07:30) – 25/12 (07:30) GMT+7: IRGC nói bốn tàu dầu trúng thủy lôi ở đông Hormuz (chưa được xác nhận); tàu Al Tarf bị trúng vật thể ngoài Oman, hai thuyền viên Ấn Độ mất tích; lệnh ngừng bắn Giáng sinh có hiệu lực, Nga và Ukraine cáo buộc nhau vi phạm; Brent chốt 90,80 USD ngày 24/12.
+- Cập nhật diễn biến Nga–Ukraine, Iran–Israel/Mỹ và Hormuz (xung đột, logistics). Thương mại, GDP, xuất nhập khẩu không thuộc đợt cập nhật này.
+- Xoá 7 tin cũ hơn 30 ngày (ngày 24/11/2026).
+
 ## v1.4.36 — 24/12/2026
 
 - Thêm 3 tin trong khung 23/12 (07:30) – 24/12 (07:30) GMT+7: Al Jazeera đưa tin Nga pháo kích Kyiv và Zaporizhzhia trước lệnh ngừng bắn Giáng sinh; Euronews đưa tin IRGC nói ba tàu chở dầu nổ sau khi trúng thủy lôi ở Hormuz (chưa được CENTCOM hay UKMTO xác nhận); CBS News đưa tin Anthropic phát hành hai mẫu Claude mới có giới hạn về nghiên cứu AI.
