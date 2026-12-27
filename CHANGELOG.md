@@ -5,6 +5,13 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.39 — 27/12/2026
+
+- Thêm 3 tin trong khung 26/12 (07:30) – 27/12 (07:30) GMT+7: Nga không kích Kyiv ngay sau khi lệnh ngừng bắn Giáng sinh hết hạn; mảnh vỡ tên lửa rơi gần Riyadh làm hai người chết; drone đánh trường học ở Taiz làm bảy dân thường chết.
+- Cập nhật diễn biến Nga–Ukraine, Yemen và Hormuz (xung đột, logistics): IRGC nói thêm hai tàu dầu nổ ở Hormuz (chưa được xác nhận). Thương mại, GDP, xuất nhập khẩu không thuộc đợt cập nhật này.
+- Không tìm thấy tin Nvidia/Jensen Huang hay Anthropic trong khung thời gian; các tin gần nhất (21–22/12) đã có từ trước.
+- Xoá 4 tin cũ hơn 30 ngày (ngày 26/11/2026).
+
 ## v1.4.38 — 26/12/2026
 
 - Thêm 5 tin trong khung 25/12 (07:30) – 26/12 (07:30) GMT+7: Trump nói sẽ ký luật siết chip AI, Trung Quốc đáp trả; lệnh ngừng bắn Giáng sinh vẫn giữ trên danh nghĩa nhưng hai bên cáo buộc vi phạm; Iran nói 14 tàu trúng mìn quanh Hormuz (Bessent bác bỏ); Brent 90,80 USD và IMO ghi nhận 183 vụ ở Hormuz; không kích cảng Ras Isa (Yemen).
