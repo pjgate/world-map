@@ -5,6 +5,13 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.41 — 29/12/2026
+
+- Thêm 4 tin trong khung 28/12 (07:30) – 29/12 (07:30) GMT+7: hai tàu dầu trúng đạn ở Hormuz (UKMTO); Mỹ để ba luật kiểm soát chip AI có hiệu lực, Trung Quốc dọa đáp trả; Singapore khởi tố Megaspeed vì chuyển server chứa chip Nvidia; Anthropic gỡ thành phần thu thập dữ liệu khỏi Claude Desktop.
+- Cập nhật diễn biến Iran–Mỹ và eo Hormuz theo ngày 28/12.
+- Xoá tin cũ hơn 30 ngày (28/11). Thương mại, GDP, xuất nhập khẩu không thuộc đợt cập nhật này.
+- Không có tin Jensen Huang/Nvidia mới trong khung (các tin về thư nội bộ của Huang là ngày 22/12 và 27/12).
+
 ## v1.4.40 — 28/12/2026
 
 - Thêm 5 tin trong khung 27/12 (07:30) – 28/12 (07:30) GMT+7: liên quân Saudi nhắm bốn tàu tiếp tế cho Houthi ở Ras Isa; JMIC ghi nhận 251 sự cố hàng hải ở vùng Vịnh; Nga tấn công làm ít nhất 13 người chết trên khắp Ukraine; Putin nói “tin” Trump; Nvidia kết thúc 2026 dưới giám sát pháp lý.
