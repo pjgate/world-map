@@ -5,6 +5,12 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.42 — 30/12/2026
+
+- Thêm 5 tin trong khung 29/12 (07:30) – 30/12 (07:30) GMT+7: Nga tấn công Kyiv bằng tên lửa đạn đạo rạng sáng 30/12, lệnh ngừng bắn Giao thừa dự kiến từ 23:01 giờ Kyiv; Trump nói Mỹ có “toàn quyền kiểm soát” Hormuz khi tàu vẫn bị tấn công; Saba (Houthi) nói không kích Saudi ở Mocha làm ít nhất 15 người chết (chưa xác minh); Brent quanh 90,5 USD; Huang nói Nvidia “100% trở lại”.
+- Cập nhật diễn biến Nga–Ukraine, Iran–Israel/Mỹ, Yemen và Hormuz (xung đột, logistics) theo ngày 29–30/12. Thương mại, GDP, xuất nhập khẩu không thuộc đợt cập nhật này.
+- Xoá 3 tin cũ hơn 30 ngày (ngày 29/11). Không tìm thấy tin Anthropic mới trong khung; tin Anthropic gỡ thành phần thu thập dữ liệu đã có ở v1.4.41.
+
 ## v1.4.41 — 29/12/2026
 
 - Thêm 4 tin trong khung 28/12 (07:30) – 29/12 (07:30) GMT+7: hai tàu dầu trúng đạn ở Hormuz (UKMTO); Mỹ để ba luật kiểm soát chip AI có hiệu lực, Trung Quốc dọa đáp trả; Singapore khởi tố Megaspeed vì chuyển server chứa chip Nvidia; Anthropic gỡ thành phần thu thập dữ liệu khỏi Claude Desktop.
