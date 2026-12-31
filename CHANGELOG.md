@@ -5,6 +5,12 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.43 — 31/12/2026
+
+- Thêm 4 tin trong khung 30/12 (07:30) – 31/12 (07:30) GMT+7: Houthi tuyên bố tấn công năng lượng Saudi và kêu gọi sơ tán bảy cảng Biển Đỏ (cập nhật diễn biến Yemen); Iran lên án không kích Mỹ nhắm Cuba tại LHQ; Anthropic gỡ mã theo dõi ẩn khỏi Claude Desktop sau phản ứng người dùng; IRGC nói tàu trúng thủy lôi gần Hormuz (chưa xác minh).
+- Xoá 7 tin cũ hơn 30 ngày (30/11 trở về trước). Không đụng tới thương mại, GDP, xuất nhập khẩu.
+- Nhiều nguồn (CNN, Bloomberg, US News, CNBC, Digitimes) không đọc được trực tiếp; một số tin chỉ dựa trên tiêu đề và đoạn trích tìm kiếm.
+
 ## v1.4.42 — 30/12/2026
 
 - Thêm 5 tin trong khung 29/12 (07:30) – 30/12 (07:30) GMT+7: Nga tấn công Kyiv bằng tên lửa đạn đạo rạng sáng 30/12, lệnh ngừng bắn Giao thừa dự kiến từ 23:01 giờ Kyiv; Trump nói Mỹ có “toàn quyền kiểm soát” Hormuz khi tàu vẫn bị tấn công; Saba (Houthi) nói không kích Saudi ở Mocha làm ít nhất 15 người chết (chưa xác minh); Brent quanh 90,5 USD; Huang nói Nvidia “100% trở lại”.
