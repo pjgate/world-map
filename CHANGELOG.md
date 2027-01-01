@@ -5,6 +5,14 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.44 — 01/01/2027
+
+- Thêm 7 tin trong khung 31/12 (07:30) – 01/01 (07:30) GMT+7: liên quân Saudi gỡ 26 quả mìn Houthi ở nam Biển Đỏ; Saudi đánh chặn tên lửa nhắm Riyadh; JMIC đếm 22 tàu bị tấn công ở Hormuz trong tháng 12; tàu MT Al Faya (cờ Liberia) trúng vật thể với ba thuyền viên mất tích; Nga và Ukraine trao đổi 700 tù binh trong lệnh ngừng bắn Tết; Amodei nói Anthropic đặt bảo mật lên hàng đầu năm 2027; Nvidia khép lại 2026 giữa điều tra chip ở Singapore.
+- Cập nhật diễn biến CONFLICTS (Nga – Ukraine, Yemen / Biển Đỏ, Iran – Israel / Mỹ) và CHOKEPOINTS (Eo Hormuz).
+- Xoá 7 tin cũ hơn 30 ngày (trước 02/12/2026). Không đụng tới thương mại, GDP, xuất nhập khẩu.
+- Không đọc được: Manila Times (bị giới hạn tốc độ) và CNBC (lỗi phía trang). Tin Trump cân nhắc tấn công Iran chỉ dựa trên Khaleej Times dẫn Axios/NYT.
+- Không tìm được tin Jensen Huang riêng trong khung thời gian đã xác minh; không đưa tin chưa kiểm chứng về cá nhân.
+
 ## v1.4.43 — 31/12/2026
 
 - Thêm 4 tin trong khung 30/12 (07:30) – 31/12 (07:30) GMT+7: Houthi tuyên bố tấn công năng lượng Saudi và kêu gọi sơ tán bảy cảng Biển Đỏ (cập nhật diễn biến Yemen); Iran lên án không kích Mỹ nhắm Cuba tại LHQ; Anthropic gỡ mã theo dõi ẩn khỏi Claude Desktop sau phản ứng người dùng; IRGC nói tàu trúng thủy lôi gần Hormuz (chưa xác minh).
