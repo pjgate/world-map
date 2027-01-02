@@ -5,6 +5,14 @@ Quy ước số phiên bản `MAJOR.MINOR.PATCH`:
 - **MINOR** (1.**4**.0): thêm tính năng hoặc lớp thông tin mới.
 - **MAJOR** (**2**.0.0): thay đổi lớn về giao diện hoặc cấu trúc dữ liệu.
 
+## v1.4.45 — 02/01/2027
+
+- Thêm 4 tin trong khung 01/01 (07:30) – 02/01 (07:30) GMT+7: Mỹ và Israel mở đợt không kích mới vào Iran, Iran đóng không phận đến 8h sáng địa phương; lệnh ngừng bắn Tết Nga–Ukraine hết hạn 23:01 ngày 1/1 giờ Kyiv, Ukraine báo tên lửa đạn đạo Nga ở Chernihiv; Hormuz còn khoảng 217 lượt tàu trong bảy ngày, thấp hơn khoảng 75% trước chiến tranh (UKMTO); Anthropic xin lỗi vì gửi tiêu đề trò chuyện Claude cho Sift (Gizmodo).
+- Cập nhật diễn biến CONFLICTS (Nga – Ukraine, Iran – Israel / Mỹ) và CHOKEPOINTS (Eo Hormuz).
+- Xoá tin cũ hơn 30 ngày (trước 03/12/2026): xoá 4 tin. Không đụng tới thương mại, GDP, xuất nhập khẩu.
+- Không đưa vào: tin Jensen Huang trong khung chỉ là hoạt động từ thiện cá nhân (Fortune), không liên quan chính sách hay kinh doanh nên không thêm. Luật kiểm soát chip được báo là sẽ ký ngày 2/1 (SEDaily, chưa xác minh), chưa đưa vào.
+- Không đọc được: RTE và The Hacker News (lỗi truy cập), Times of Israel (lỗi trang). Tin Anthropic dựa trên Gizmodo; tin Iran dựa trên Euronews và ABC (một số chi tiết là tuyên bố của IDF và truyền thông Iran, chưa xác minh).
+
 ## v1.4.44 — 01/01/2027
 
 - Thêm 7 tin trong khung 31/12 (07:30) – 01/01 (07:30) GMT+7: liên quân Saudi gỡ 26 quả mìn Houthi ở nam Biển Đỏ; Saudi đánh chặn tên lửa nhắm Riyadh; JMIC đếm 22 tàu bị tấn công ở Hormuz trong tháng 12; tàu MT Al Faya (cờ Liberia) trúng vật thể với ba thuyền viên mất tích; Nga và Ukraine trao đổi 700 tù binh trong lệnh ngừng bắn Tết; Amodei nói Anthropic đặt bảo mật lên hàng đầu năm 2027; Nvidia khép lại 2026 giữa điều tra chip ở Singapore.
